@@ -31,26 +31,26 @@ Priority is a study guide, not an official exam scale. Rows carry a priority lab
 
 ### Essential nouns
 
-| Latvian | English | Gender; plural | Useful form / phrase | Priority |
-|---|---|---|---|---|
-| cilvēks | person | m.; cilvēki | cilvēkam; labs cilvēks | P1 |
-| vārds | first name; word | m.; vārdi | vārda; mans vārds ir… | P1 |
-| uzvārds | surname | m.; uzvārdi | uzvārda; kāds ir jūsu uzvārds? | P1 |
-| adrese | address | f.; adreses | adresē; mana adrese ir… | P1 |
-| tālrunis | telephone | m.; tālruņi | pa tālruni | P1 |
-| dzimšanas diena | birthday | f.; dzimšanas dienas | man ir dzimšanas diena | P1 |
-| ģimene | family | f.; ģimenes | manā ģimenē; ģimenei | P1 |
-| tēvs / māte | father / mother | m. / f.; tēvi / mātes | tēvam / mātei | P1 |
-| dēls / meita | son / daughter | m. / f.; dēli / meitas | dēlam / meitai | P1 |
-| vīrs / sieva | husband / wife | m. / f.; vīri / sievas | ar vīru / sievu | P1 |
-| brālis / māsa | brother / sister | m. / f.; brāļi / māsas | brālim / māsai | P1 |
-| vectēvs / vecmāmiņa | grandfather / grandmother | m. / f.; vectēvi / vecmāmiņas | pie vecvecākiem | P1 |
-| draugs / draudzene | male friend / female friend | m. / f.; draugi / draudzenes | kopā ar draugu | P1 |
-| radinieks | relative | m.; radinieki | pie radiniekiem | P2 |
-| vecums | age | m.; vecumi | cik jums ir gadu? | P1 |
-| valsts / pilsēta | country / city | f. / f.; valstis / pilsētas | dzīvo Latvijā / Rīgā | P1 |
-| tautība | nationality | f.; tautības | pēc tautības | P2 |
-| ģimenes stāvoklis | marital status | m.; stāvokļi | precējies / neprecējusies | P2 |
+| Latvian | English | Gender; plural | Useful form / phrase | Three everyday examples (Latvian — English) | Priority |
+|---|---|---|---|---|---|
+| cilvēks | person | m.; cilvēki | cilvēkam; labs cilvēks | **Cilvēks gaida autobusu.** — A person is waiting for the bus.<br>**Es palīdzu cilvēkam.** — I am helping the person.<br>**Šeit strādā daudz cilvēku.** — Many people work here. | P1 |
+| vārds | first name; word | m.; vārdi | vārda; mans vārds ir… | **Kāds ir tavs vārds?** — What is your first name?<br>**Manas meitas vārds ir Anna.** — My daughter’s name is Anna.<br>**Lūdzu, uzraksti savu vārdu.** — Please write your name. | P1 |
+| uzvārds | surname | m.; uzvārdi | uzvārda; kāds ir jūsu uzvārds? | **Kāds ir jūsu uzvārds?** — What is your surname?<br>**Lūdzu, ierakstiet uzvārdu veidlapā.** — Please enter your surname on the form.<br>**Viņas uzvārds ir Liepa.** — Her surname is Liepa. | P1 |
+| adrese | address | f.; adreses | adresē; mana adrese ir… | **Kāda ir tava adrese?** — What is your address?<br>**Es pierakstu jauno adresi.** — I am writing down the new address.<br>**Adrese ir uz vizītkartes.** — The address is on the business card. | P1 |
+| tālrunis | telephone | m.; tālruņi | pa tālruni | **Mans tālrunis ir somā.** — My phone is in my bag.<br>**Es runāju ar mammu pa tālruni.** — I am talking with Mum on the phone.<br>**Vai tev ir mans tālruņa numurs?** — Do you have my phone number? | P1 |
+| dzimšanas diena | birthday | f.; dzimšanas dienas | man ir dzimšanas diena | **Manai māsai šodien ir dzimšanas diena.** — It is my sister’s birthday today.<br>**Savu dzimšanas dienu svinēšu mājās.** — I will celebrate my birthday at home.<br>**Kad ir tava dzimšanas diena?** — When is your birthday? | P1 |
+| ģimene | family | f.; ģimenes | manā ģimenē; ģimenei | **Mana ģimene dzīvo Rīgā.** — My family lives in Riga.<br>**Brīvdienās esmu kopā ar ģimeni.** — I spend my days off with my family.<br>**Visa ģimene vakariņo kopā.** — The whole family has dinner together. | P1 |
+| tēvs / māte | father / mother | m. / f.; tēvi / mātes | tēvam / mātei | **Mans tēvs strādā skolā.** — My father works at a school.<br>**Mana māte dzīvo netālu no manis.** — My mother lives near me.<br>**Es zvanu tēvam un mātei katru nedēļu.** — I call my father and mother every week. | P1 |
+| dēls / meita | son / daughter | m. / f.; dēli / meitas | dēlam / meitai | **Mans dēls iet skolā.** — My son goes to school.<br>**Mana meita mācās universitātē.** — My daughter studies at university.<br>**Es palīdzu dēlam un meitai pildīt mājasdarbus.** — I help my son and daughter with their homework. | P1 |
+| vīrs / sieva | husband / wife | m. / f.; vīri / sievas | ar vīru / sievu | **Mans vīrs brauc uz darbu ar autobusu.** — My husband goes to work by bus.<br>**Mana sieva strādā slimnīcā.** — My wife works at a hospital.<br>**Brīvdienās vīrs un sieva brauc pie vecākiem.** — The husband and wife visit their parents on days off. | P1 |
+| brālis / māsa | brother / sister | m. / f.; brāļi / māsas | brālim / māsai | **Mans brālis dzīvo Liepājā.** — My brother lives in Liepāja.<br>**Es piezvanīšu māsai pēc darba.** — I will call my sister after work.<br>**Brālis un māsa kopā brauc pie vecākiem.** — The brother and sister are going to their parents together. | P1 |
+| vectēvs / vecmāmiņa | grandfather / grandmother | m. / f.; vectēvi / vecmāmiņas | pie vecvecākiem | **Vectēvs dzīvo laukos.** — Grandfather lives in the countryside.<br>**Vecmāmiņa cep ābolu kūku.** — Grandma is baking an apple cake.<br>**Svētdien brauksim pie vecvecākiem.** — We will visit our grandparents on Sunday. | P1 |
+| draugs / draudzene | male friend / female friend | m. / f.; draugi / draudzenes | kopā ar draugu | **Mans draugs strādā centrā.** — My friend works downtown.<br>**Es satikšu draudzeni pie stacijas.** — I will meet my friend at the station.<br>**Draugi mani uzaicināja uz ballīti.** — My friends invited me to a party. | P1 |
+| radinieks | relative | m.; radinieki | pie radiniekiem | **Vasarā pie mums atbrauc radinieki.** — Relatives come to visit us in summer.<br>**Es bieži sazvanos ar radiniekiem.** — I often talk with my relatives on the phone.<br>**Viens radinieks dzīvo ārzemēs.** — One relative lives abroad. | P2 |
+| vecums | age | m.; vecumi | cik jums ir gadu? | **Cik jums ir gadu?** — How old are you?<br>**Vecums nav norādīts dokumentā.** — The age is not listed in the document.<br>**Mēs ar māsu esam gandrīz vienā vecumā.** — My sister and I are almost the same age. | P1 |
+| valsts / pilsēta | country / city | f. / f.; valstis / pilsētas | dzīvo Latvijā / Rīgā | **Latvija ir skaista valsts.** — Latvia is a beautiful country.<br>**Rīga ir lielākā pilsēta Latvijā.** — Riga is the largest city in Latvia.<br>**Nedēļas nogalē braucam uz citu pilsētu.** — We are going to another city at the weekend. | P1 |
+| tautība | nationality | f.; tautības | pēc tautības | **Kāda ir tava tautība?** — What is your nationality?<br>**Viņa ir latviete pēc tautības.** — She is Latvian by nationality.<br>**Veidlapā jāieraksta tautība.** — You need to write your nationality on the form. | P2 |
+| ģimenes stāvoklis | marital status | m.; stāvokļi | precējies / neprecējusies | **Kāds ir jūsu ģimenes stāvoklis?** — What is your marital status?<br>**Veidlapā norādīju savu ģimenes stāvokli.** — I entered my marital status on the form.<br>**Viņas ģimenes stāvoklis ir “precējusies”.** — Her marital status is “married”. | P2 |
 
 ### Essential verbs
 
@@ -120,27 +120,27 @@ Priority is a study guide, not an official exam scale. Rows carry a priority lab
 
 ### Essential nouns
 
-| Latvian | English | Gender; plural | Useful form / phrase | Priority |
-|---|---|---|---|---|
-| dzīvesvieta | place of residence | f.; dzīvesvietas | manā dzīvesvietā | P1 |
-| māja | house | f.; mājas | mājā; pie mājas | P1 |
-| dzīvoklis | apartment | m.; dzīvokļi | dzīvoklī; dzīvokļa īre | P1 |
-| lauku māja | country house | f.; lauku mājas | laukos | P1 |
-| istaba | room | f.; istabas | istabā; divas istabas | P1 |
-| virtuve | kitchen | f.; virtuves | virtuvē | P1 |
-| dzīvojamā istaba | living room | f.; dzīvojamās istabas | dzīvojamā istabā | P1 |
-| guļamistaba | bedroom | f.; guļamistabas | guļamistabā | P1 |
-| vannas istaba | bathroom | f.; vannas istabas | vannas istabā | P1 |
-| galds / krēsls | table / chair | m. / m.; galdi / krēsli | uz galda; pie krēsla | P1 |
-| gulta / skapis | bed / wardrobe | f. / m.; gultas / skapji | gultā; skapī | P1 |
-| atslēga | key | f.; atslēgas | ar atslēgu; mājas atslēga | P1 |
-| logs / durvis | window / door | m. / f. pl.; logi / — | pie loga; pie durvīm | P1 |
-| apkārtne | neighbourhood, surroundings | f.; apkārtnes | mājas apkārtnē | P2 |
-| īpašums | property | m.; īpašumi | īpašumā; mans īpašums | P2 |
-| īre | rent | f.; īres | īrēt dzīvokli; īres maksa | P1 |
-| remonts | repair, renovation | m.; remonti | veikt remontu | P2 |
-| elektrība / ūdens / gāze | electricity / water / gas | f. / m. / f. | par elektrību; silts ūdens | P1 |
-| apkure | heating | f.; apkures | centrālā apkure | P2 |
+| Latvian | English | Gender; plural | Useful form / phrase | Three everyday examples (Latvian — English) | Priority |
+|---|---|---|---|---|---|
+| dzīvesvieta | place of residence | f.; dzīvesvietas | manā dzīvesvietā | **Mana dzīvesvieta ir Rīgā.** — I live in Riga.<br>**Mana dzīvesvieta ir netālu no centra.** — I live near the centre.<br>**Veidlapā ierakstīju savu dzīvesvietu.** — I wrote my place of residence on the form. | P1 |
+| māja | house | f.; mājas | mājā; pie mājas | **Mūsu māja atrodas pie upes.** — Our house is by the river.<br>**Mājai ir liels dārzs.** — The house has a large garden.<br>**Vakar krāsojām mājas durvis.** — Yesterday we painted the house door. | P1 |
+| dzīvoklis | apartment | m.; dzīvokļi | dzīvoklī; dzīvokļa īre | **Mēs īrējam divistabu dzīvokli.** — We rent a two-room apartment.<br>**Dzīvoklī ir balkons un gaiša virtuve.** — The apartment has a balcony and a bright kitchen.<br>**Cik maksā šis dzīvoklis?** — How much does this apartment cost? | P1 |
+| lauku māja | country house | f.; lauku mājas | laukos | **Vecākiem ir lauku māja pie ezera.** — My parents have a country house by a lake.<br>**Vasarā dzīvojam lauku mājā.** — We live in the country house in summer.<br>**Lauku mājai vajag jaunu jumtu.** — The country house needs a new roof. | P1 |
+| istaba | room | f.; istabas | istabā; divas istabas | **Bērnu istaba ir gaiša un silta.** — The children’s room is bright and warm.<br>**Es katru sestdienu uzkopju istabu.** — I clean the room every Saturday.<br>**Manā istabā ir rakstāmgalds.** — There is a desk in my room. | P1 |
+| virtuve | kitchen | f.; virtuves | virtuvē | **Mamma gatavo vakariņas virtuvē.** — Mum is making dinner in the kitchen.<br>**Virtuvē ir jauns galds.** — There is a new table in the kitchen.<br>**Pēc ēšanas es nomazgāju traukus virtuvē.** — After eating, I wash the dishes in the kitchen. | P1 |
+| dzīvojamā istaba | living room | f.; dzīvojamās istabas | dzīvojamā istabā | **Mēs skatāmies televizoru dzīvojamā istabā.** — We watch television in the living room.<br>**Dzīvojamā istabā ir liels dīvāns.** — There is a large sofa in the living room.<br>**Viesi sēž dzīvojamā istabā.** — The guests are sitting in the living room. | P1 |
+| guļamistaba | bedroom | f.; guļamistabas | guļamistabā | **Guļamistabā ir liela gulta.** — There is a large bed in the bedroom.<br>**Es vakarā lasu guļamistabā.** — I read in the bedroom in the evening.<br>**Mēs nopirkām jaunu skapi guļamistabai.** — We bought a new wardrobe for the bedroom. | P1 |
+| vannas istaba | bathroom | f.; vannas istabas | vannas istabā | **No rīta es mazgājos vannas istabā.** — I wash in the bathroom in the morning.<br>**Vannas istabā ir veļas mašīna.** — There is a washing machine in the bathroom.<br>**Lūdzu, atstāj dvieli vannas istabā.** — Please leave the towel in the bathroom. | P1 |
+| galds / krēsls | table / chair | m. / m.; galdi / krēsli | uz galda; pie krēsla | **Uz galda stāv kafijas krūze.** — A cup of coffee is on the table.<br>**Šis krēsls ir ļoti ērts.** — This chair is very comfortable.<br>**Vakariņās visi sēž pie viena galda.** — Everyone sits at one table for dinner. | P1 |
+| gulta / skapis | bed / wardrobe | f. / m.; gultas / skapji | gultā; skapī | **Kaķis guļ uz gultas.** — The cat is sleeping on the bed.<br>**Mēteļus pakar skapī.** — We hang coats in the wardrobe.<br>**Bērna gulta ir blakus skapim.** — The child’s bed is next to the wardrobe. | P1 |
+| atslēga | key | f.; atslēgas | ar atslēgu; mājas atslēga | **Kur ir dzīvokļa atslēga?** — Where is the apartment key?<br>**Es aizslēdzu durvis ar atslēgu.** — I locked the door with the key.<br>**Atslēga ir uz galda pie telefona.** — The key is on the table by the phone. | P1 |
+| logs / durvis | window / door | m. / f. pl.; logi / — | pie loga; pie durvīm | **No rīta atveru logu.** — I open the window in the morning.<br>**Pie durvīm stāv kurpes.** — The shoes are by the door.<br>**Pirms gulētiešanas aizveram logus un durvis.** — We close the windows and doors before bed. | P1 |
+| apkārtne | neighbourhood, surroundings | f.; apkārtnes | mājas apkārtnē | **Mājas apkārtnē ir parks.** — There is a park near the house.<br>**Šajā apkārtnē ir vairāki veikali.** — There are several shops in this neighbourhood.<br>**Man patīk dzīvot klusā apkārtnē.** — I like living in a quiet neighbourhood. | P2 |
+| īpašums | property | m.; īpašumi | īpašumā; mans īpašums | **Šis īpašums pieder maniem vecākiem.** — This property belongs to my parents.<br>**Viņi pārdod savu īpašumu laukos.** — They are selling their property in the countryside.<br>**Mēs apskatījām īpašumu sestdien.** — We viewed the property on Saturday. | P2 |
+| īre | rent | f.; īres | īrēt dzīvokli; īres maksa | **Īre jāmaksā līdz mēneša piektajam datumam.** — Rent must be paid by the fifth of the month.<br>**Cik ir īres maksa?** — How much is the rent?<br>**Mēs meklējam dzīvokli īrei.** — We are looking for an apartment to rent. | P1 |
+| remonts | repair, renovation | m.; remonti | veikt remontu | **Dzīvoklī sākās remonts.** — Renovations have started in the apartment.<br>**Remonts ilgs divas nedēļas.** — The renovation will take two weeks.<br>**Pēc remonta virtuve izskatās daudz labāk.** — The kitchen looks much better after the renovation. | P2 |
+| elektrība / ūdens / gāze | electricity / water / gas | f. / m. / f. | par elektrību; silts ūdens | **Mēs maksājam par elektrību reizi mēnesī.** — We pay for electricity once a month.<br>**Vannas istabā nav karstā ūdens.** — There is no hot water in the bathroom.<br>**Virtuvē izmantojam gāzi ēdiena gatavošanai.** — We use gas to cook in the kitchen. | P1 |
+| apkure | heating | f.; apkures | centrālā apkure | **Centrālo apkuri ieslēdz oktobrī.** — They turn on the central heating in October.<br>**Ziemā dzīvoklī ieslēdzam apkuri.** — We turn on the heating in the apartment in winter.<br>**Vai šajā mājā ir centrālā apkure?** — Does this house have central heating? | P2 |
 
 ### Essential verbs, adjectives and phrases
 
@@ -177,21 +177,21 @@ Priority is a study guide, not an official exam scale. Rows carry a priority lab
 
 ### Essential nouns
 
-| Latvian | English | Gender; plural | Useful form / phrase | Priority |
-|---|---|---|---|---|
-| skola | school | f.; skolas | skolā; iet uz skolu | P1 |
-| augstskola | university | f.; augstskolas | studēt augstskolā | P1 |
-| profesionālā skola | vocational school | f.; profesionālās skolas | mācīties skolā | P2 |
-| skolēns / skolotājs | pupil / teacher | m.; skolēni / skolotāji | skolēnam; skolotājam | P1 |
-| students / pasniedzējs | student / lecturer | m.; studenti / pasniedzēji | studentam; pasniedzējam | P1 |
-| mācību priekšmets | school subject | m.; mācību priekšmeti | man patīk latviešu valoda | P1 |
-| valoda | language | f.; valodas | latviešu valodā | P1 |
-| kurss | course | m.; kursi | apmeklēt kursus | P1 |
-| izglītība | education | f.; izglītības | augstākā izglītība | P1 |
-| specialitāte | speciality, field | f.; specialitātes | mana specialitāte ir… | P2 |
-| eksāmens | exam | m.; eksāmeni | gatavoties eksāmenam | P1 |
-| semestris | semester | m.; semestri | šajā semestrī | P2 |
-| diploms | diploma | m.; diplomi | saņemt diplomu | P2 |
+| Latvian | English | Gender; plural | Useful form / phrase | Three everyday examples (Latvian — English) | Priority |
+|---|---|---|---|---|---|
+| skola | school | f.; skolas | skolā; iet uz skolu | **Bērni no rīta iet uz skolu.** — The children go to school in the morning.<br>**Skola atrodas blakus parkam.** — The school is next to the park.<br>**Pēc skolas meita iet uz peldēšanas nodarbību.** — After school, my daughter goes to swimming lessons. | P1 |
+| augstskola | university | f.; augstskolas | studēt augstskolā | **Mans brālis studē augstskolā.** — My brother studies at university.<br>**Augstskola atrodas pilsētas centrā.** — The university is in the city centre.<br>**Pēc skolas viņa pieteiksies augstskolā.** — After school, she will apply to university. | P1 |
+| profesionālā skola | vocational school | f.; profesionālās skolas | mācīties skolā | **Viņš mācās profesionālajā skolā.** — He studies at a vocational school.<br>**Profesionālā skola piedāvā pavāra kursus.** — The vocational school offers cookery courses.<br>**Pēc pamatskolas viņa izvēlējās profesionālo skolu.** — After basic school, she chose a vocational school. | P2 |
+| skolēns / skolotājs | pupil / teacher | m.; skolēni / skolotāji | skolēnam; skolotājam | **Skolēns gatavojas pārbaudes darbam.** — The pupil is preparing for a test.<br>**Skolotājs paskaidroja jauno uzdevumu.** — The teacher explained the new task.<br>**Pēc stundas es pajautāšu skolotājam.** — I will ask the teacher after class. | P1 |
+| students / pasniedzējs | student / lecturer | m.; studenti / pasniedzēji | studentam; pasniedzējam | **Students gatavojas eksāmenam bibliotēkā.** — The student is preparing for an exam in the library.<br>**Pasniedzējs sāks lekciju pulksten deviņos.** — The lecturer will start the lecture at nine.<br>**Es palīdzēju studentam atrast klasi.** — I helped the student find the classroom. | P1 |
+| mācību priekšmets | school subject | m.; mācību priekšmeti | man patīk latviešu valoda | **Mans mīļākais mācību priekšmets ir vēsture.** — My favourite school subject is history.<br>**Kāds mācību priekšmets tev patīk?** — Which school subject do you like?<br>**Rīt mums būs jauns mācību priekšmets.** — We will have a new school subject tomorrow. | P1 |
+| valoda | language | f.; valodas | latviešu valodā | **Mājās mēs runājam latviešu valodā.** — At home we speak Latvian.<br>**Es mācos jaunu valodu.** — I am learning a new language.<br>**Kādā valodā ir šī grāmata?** — What language is this book in? | P1 |
+| kurss | course | m.; kursi | apmeklēt kursus | **Es apmeklēju latviešu valodas kursu.** — I attend a Latvian language course.<br>**Kurss sākas pirmdien.** — The course starts on Monday.<br>**Pēc darba eju uz kursu.** — I go to the course after work. | P1 |
+| izglītība | education | f.; izglītības | augstākā izglītība | **Viņai ir augstākā izglītība.** — She has a university degree.<br>**Izglītība palīdz atrast labu darbu.** — Education helps you find a good job.<br>**Viņš turpina izglītību vakaros.** — He continues his education in the evenings. | P1 |
+| specialitāte | speciality, field | f.; specialitātes | mana specialitāte ir… | **Mana specialitāte ir medicīna.** — My field is medicine.<br>**Kādu specialitāti tu studē?** — What field are you studying?<br>**Viņa izvēlējās ārsta specialitāti.** — She chose the medical profession. | P2 |
+| eksāmens | exam | m.; eksāmeni | gatavoties eksāmenam | **Eksāmens ir nākamajā nedēļā.** — The exam is next week.<br>**Es gatavojos latviešu valodas eksāmenam.** — I am preparing for the Latvian exam.<br>**Pēc eksāmena iesim uz kafejnīcu.** — After the exam, we will go to a café. | P1 |
+| semestris | semester | m.; semestri | šajā semestrī | **Šajā semestrī apmeklēju piecus kursus.** — I am taking five courses this semester.<br>**Semestris sākas septembrī.** — The semester starts in September.<br>**Eksāmeni ir semestra beigās.** — Exams are at the end of the semester. | P2 |
+| diploms | diploma | m.; diplomi | saņemt diplomu | **Viņa saņēma diplomu jūnijā.** — She received her diploma in June.<br>**Diploms ir mapē uz galda.** — The diploma is in a folder on the table.<br>**Pēc studijām diploms būs vajadzīgs, meklējot darbu.** — After studying, the diploma will be needed when looking for work. | P2 |
 
 ### Education and language details
 
@@ -235,21 +235,21 @@ Priority is a study guide, not an official exam scale. Rows carry a priority lab
 
 ### Essential nouns
 
-| Latvian | English | Gender; plural | Useful form / phrase | Priority |
-|---|---|---|---|---|
-| darbs | work, job | m.; darbi | darbā; meklēt darbu | P1 |
-| darbavieta | workplace | f.; darbavietas | manā darbavietā | P1 |
-| profesija | profession | f.; profesijas | mana profesija | P1 |
-| kolēģis / kolēģe | male / female colleague | m. / f.; kolēģi / kolēģes | ar kolēģiem | P1 |
-| priekšnieks / vadītājs | boss / manager | m.; priekšnieki / vadītāji | runāt ar vadītāju | P2 |
-| darba devējs / darba ņēmējs | employer / employee | m.; darba devēji / darba ņēmēji | darba līgums | P2 |
-| pienākums | duty, responsibility | m.; pienākumi | darba pienākumi | P1 |
-| alga / ienākumi | salary / income | f. / m. pl. | saņemt algu | P1 |
-| darba laiks | working hours | m.; darba laiki | darba laiks sākas… | P1 |
-| darba diena / brīvdiena | workday / day off | f.; darba dienas / brīvdienas | darba dienās | P1 |
-| komandējums | business trip | m.; komandējumi | braukt komandējumā | P2 |
-| sludinājums | advertisement, job listing | m.; sludinājumi | darba sludinājums | P1 |
-| pieteikums / līgums | application / contract | m.; pieteikumi / līgumi | iesniegt pieteikumu | P2 |
+| Latvian | English | Gender; plural | Useful form / phrase | Three everyday examples (Latvian — English) | Priority |
+|---|---|---|---|---|---|
+| darbs | work, job | m.; darbi | darbā; meklēt darbu | **Mans darbs sākas pulksten deviņos.** — My work starts at nine.<br>**Pēc darba eju uz veikalu.** — I go to the shop after work.<br>**Šodien darbā ir daudz cilvēku.** — There are many people at work today. | P1 |
+| darbavieta | workplace | f.; darbavietas | manā darbavietā | **Mana darbavieta atrodas pilsētas centrā.** — My workplace is in the city centre.<br>**Darbinieki darbavietā sāk darbu astoņos.** — Employees start work at eight at the workplace.<br>**Kā nokļūt līdz jūsu darbavietai?** — How do I get to your workplace? | P1 |
+| profesija | profession | f.; profesijas | mana profesija ir… | **Es strādāju par skolotāju.** — I work as a teacher.<br>**Kāda ir tava profesija?** — What is your profession?<br>**Viņa vēlas mainīt profesiju.** — She wants to change careers. | P1 |
+| kolēģis / kolēģe | male / female colleague | m. / f.; kolēģi / kolēģes | ar kolēģiem | **Mans kolēģis palīdz man ar datoru.** — My colleague is helping me with the computer.<br>**Es pusdienoju ar kolēģiem.** — I have lunch with my colleagues.<br>**Rīt kolēģe strādās citā birojā.** — Tomorrow my colleague will work in another office. | P1 |
+| priekšnieks / vadītājs | boss / manager | m.; priekšnieki / vadītāji | runāt ar vadītāju | **Priekšnieks šodien ir sapulcē.** — The boss is in a meeting today.<br>**Es runāju ar vadītāju par grafiku.** — I am talking with the manager about the schedule.<br>**Vadītājs atbildēs uz e-pastu vēlāk.** — The manager will reply to the email later. | P2 |
+| darba devējs / darba ņēmējs | employer / employee | m.; darba devēji / darba ņēmēji | darba līgums | **Darba devējs meklē jaunu darbinieku.** — The employer is looking for a new employee.<br>**Darba ņēmējs paraksta līgumu.** — The employee signs the contract.<br>**Darba devējs runā ar darba ņēmēju par darba laiku.** — The employer is talking with the employee about working hours. | P2 |
+| pienākums | duty, responsibility | m.; pienākumi | darba pienākumi | **Mans galvenais pienākums ir apkalpot klientus.** — My main duty is to serve customers.<br>**Darba pienākumi ir aprakstīti līgumā.** — The job duties are described in the contract.<br>**Šodien man ir jauns pienākums.** — I have a new task today. | P1 |
+| alga / ienākumi | salary / income | f. / m. pl. | saņemt algu | **Algu saņemu reizi mēnesī.** — I receive my salary once a month.<br>**Viņa meklē darbu ar labāku algu.** — She is looking for a job with a better salary.<br>**Ienākumi ir norādīti pieteikumā.** — The income is listed in the application. | P1 |
+| darba laiks | working hours | m.; darba laiki | darba laiks sākas… | **Mans darba laiks ir no deviņiem līdz pieciem.** — My working hours are from nine to five.<br>**Darba laiks sākas astoņos.** — Working hours start at eight.<br>**Vai šodien darba laiks beidzas agrāk?** — Do working hours end earlier today? | P1 |
+| darba diena / brīvdiena | workday / day off | f.; darba dienas / brīvdienas | darba dienās | **Darba dienās ceļos agri.** — I get up early on workdays.<br>**Svētdiena ir mana brīvdiena.** — Sunday is my day off.<br>**Brīvdienā mēs braucam pie draugiem.** — On my day off we visit friends. | P1 |
+| komandējums | business trip | m.; komandējumi | braukt komandējumā | **Nākamnedēļ man būs komandējums uz Liepāju.** — I have a business trip to Liepāja next week.<br>**Komandējumā braukšu ar vilcienu.** — I will travel by train on the business trip.<br>**Pēc komandējuma atgriezīšos darbā.** — I will return to work after the business trip. | P2 |
+| sludinājums | advertisement, job listing | m.; sludinājumi | darba sludinājums | **Internetā atradu interesantu darba sludinājumu.** — I found an interesting job listing online.<br>**Sludinājumā norādīts tālruņa numurs.** — The advertisement lists a phone number.<br>**Es atbildēju uz sludinājumu vakar.** — I replied to the listing yesterday. | P1 |
+| pieteikums / līgums | application / contract | m.; pieteikumi / līgumi | iesniegt pieteikumu | **Es aizpildīju darba pieteikumu.** — I filled out the job application.<br>**Pieteikumu nosūtīju pa e-pastu.** — I sent the application by email.<br>**Līgumu parakstīsim piektdien.** — We will sign the contract on Friday. | P2 |
 
 **Useful professions:** ārsts/ārste — doctor; skolotājs/skolotāja — teacher; pavārs/pavāre — cook; pārdevējs/pārdevēja — salesperson; šoferis — driver; medmāsa — nurse; inženieris — engineer; frizieris — hairdresser; students — student; strādnieks — worker.
 
@@ -1199,6 +1199,26 @@ Forms are ordered **es / tu / viņš-viņa / mēs / jūs / viņi-viņas**. The f
 **Prepositions:** ar, bez, līdz, no, pa, par, pie, pirms, pēc, uz, virs, zem, aiz, blakus, starp.
 
 **Conjunctions/connectors:** un, bet, vai, jo, tāpēc ka, ka, ja, tad, arī, tomēr, tāpēc, pēc tam, vispirms.
+
+#### Three everyday examples for each preposition
+
+| Preposition | Latvian sentences | English meanings |
+|---|---|---|
+| **ar** | Es eju uz kino ar draugu. · Viņa brauc ar autobusu. · Es runāju ar ārstu. | I’m going to the cinema with a friend. · She travels by bus. · I’m talking with the doctor. |
+| **bez** | Es dzeru tēju bez cukura. · Viņš izgāja bez mēteļa. · Bez biļetes autobusā braukt nedrīkst. | I drink tea without sugar. · He went out without a coat. · You must not ride the bus without a ticket. |
+| **līdz** | Es strādāju līdz pieciem. · Ejiet līdz stacijai. · No mājām līdz skolai ir desmit minūtes. | I work until five. · Walk as far as the station. · It takes ten minutes from home to school. |
+| **no** | Es nāku no darba. · Viņa ir no Latvijas. · Veikals ir atvērts no deviņiem līdz sešiem. | I’m coming from work. · She is from Latvia. · The shop is open from nine to six. |
+| **pa** | Mēs pastaigājamies pa parku. · Es braucu pa Latviju. · Pa ceļam nopirkām maizi. | We’re walking through the park. · I’m travelling around Latvia. · We bought bread on the way. |
+| **par** | Mēs runājam par darbu. · Es maksāju piecus eiro par biļeti. · Viņa strādā par ārsti. | We’re talking about work. · I’m paying five euros for a ticket. · She works as a doctor. |
+| **pie** | Es gaidu pie durvīm. · Viņš ir pie ārsta. · Mēs braucam pie draugiem. | I’m waiting by the door. · He is at the doctor’s. · We’re going to our friends’ place. |
+| **pirms** | Es brokastoju pirms darba. · Pirms filmas nopirkām biļetes. · Nomazgā rokas pirms vakariņām. | I have breakfast before work. · We bought tickets before the film. · Wash your hands before dinner. |
+| **pēc** | Pēc darba eju mājās. · Pēc stundas sākas filma. · Mēs runājām pēc stundām. | I go home after work. · The film starts in an hour. · We talked after class. |
+| **uz** | Es eju uz veikalu. · Grāmata ir uz galda. · Rīt brauksim uz Rīgu. | I’m going to the shop. · The book is on the table. · We’re going to Riga tomorrow. |
+| **virs** | Lampa ir virs galda. · Putns lido virs mājas. · Cena ir virs desmit eiro. | The lamp is above the table. · A bird is flying above the house. · The price is over ten euros. |
+| **zem** | Kaķis guļ zem galda. · Kurpes ir zem gultas. · Temperatūra ir zem nulles. | The cat is sleeping under the table. · The shoes are under the bed. · The temperature is below zero. |
+| **aiz** | Autobusa pietura ir aiz stūra. · Es stāvu aiz mājas. · Viņš sēž aiz manis. | The bus stop is around the corner. · I’m standing behind the house. · He is sitting behind me. |
+| **blakus** | Aptieka ir blakus bankai. · Es sēžu blakus draudzenei. · Mūsu māja atrodas blakus parkam. | The pharmacy is next to the bank. · I’m sitting next to my friend. · Our house is next to the park. |
+| **starp** | Veikals ir starp banku un aptieku. · Viņa sēž starp draugiem. · Parks atrodas starp māju un skolu. | The shop is between the bank and pharmacy. · She is sitting among friends. · The park is between the house and school. |
 
 ---
 
