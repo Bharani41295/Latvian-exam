@@ -324,6 +324,16 @@ Priority is a study guide, not an official exam scale. Rows carry a priority lab
 - **Rīt būs saulains laiks, tāpēc iesim pastaigāties.** — Tomorrow the weather will be sunny, so we will go for a walk.
 - **Cikos sākas filma? — Tā sākas pulksten astoņos vakarā.** — What time does the film start? — It starts at eight in the evening.
 
+### Coverage additions: weather and time frames
+
+| Category | Latvian | English / use | Priority |
+|---|---|---|---|
+| Noun | lietus / sniegs / vējš | rain / snow / wind | P1 |
+| Noun | laikapstākļi | weather conditions | P2 |
+| Adverb | darbdienās / brīvdienās | on weekdays / at weekends | P1 |
+| Adverbial phrase | pa ceļam | on the way | P2 |
+| Preposition frame | no rīta līdz vakaram; no pirmdienas līdz piektdienai | from morning to evening; from Monday to Friday | P1 |
+
 ## 6. Housework, pets, meals and food
 
 ### Weekly routine and household duties
@@ -363,6 +373,19 @@ Priority is a study guide, not an official exam scale. Rows carry a priority lab
 - **Parasti brokastīs ēdu maizi un sieru.** — I usually eat bread and cheese for breakfast.
 - **Mēs sadalām mājas darbus: es gatavoju, bet vīrs uzkopj istabas.** — We share the housework: I cook, and my husband cleans the rooms.
 - **Mums ir kaķis. Meita viņu baro katru rītu.** — We have a cat. My daughter feeds it every morning.
+
+### Coverage additions: foods in the sample tasks
+
+| Category | Latvian | English / use | Priority |
+|---|---|---|---|
+| Noun | lasis | salmon | P1 |
+| Noun | cepti kartupeļi | fried potatoes | P1 |
+| Noun | pica | pizza | P1 |
+| Noun | šokolādes kūka | chocolate cake | P1 |
+| Noun | tradicionāls ēdiens; latviešu / igauņu / lietuviešu ēdieni | traditional dish; Latvian / Estonian / Lithuanian dishes | P2 |
+| Verb | cept | fry, bake | P1 |
+| Adjective | cepts, cepta; cepti, ceptas | fried, baked | P1 |
+| Phrase / preposition frame | Man garšo lasis ar ceptiem kartupeļiem. | I like salmon with fried potatoes. | P1 |
 
 ## 7. Free time, hobbies, information and sports
 
@@ -407,6 +430,21 @@ Priority is a study guide, not an official exam scale. Rows carry a priority lab
 - **Sestdien mēs apmeklējām muzeju, bet svētdien atpūtāmies pie ezera.** — On Saturday we visited a museum, but on Sunday we relaxed by a lake.
 - **Kā jūs parasti iegūstat ziņas? — Es tās lasu internetā.** — How do you usually get the news? — I read it online.
 
+### Coverage additions: media and public events
+
+| Category | Latvian | English / use | Priority |
+|---|---|---|---|
+| Noun | radiostacija / virsraksts / intervija | radio station / headline / interview | P2 |
+| Noun | mūziķis / mūziķe; dziedātājs / dziedātāja | male/female musician; male/female singer | P2 |
+| Noun | stadions / festivāls / mājaslapa | stadium / festival / website | P2 |
+| Noun | interešu klubs / lekcija / koncertu cikls / atklāšana | interest club / lecture / concert series / opening | P2 |
+| Noun | pianists / džeza mūzikas grupa / amatniecības centrs / stikla trauku izstāde | pianist / jazz music group / crafts centre / glassware exhibition | P2 |
+| Verb | viesoties / uzstāties / organizēt | visit/stay as a guest / perform / organise | P2 |
+| Adjective | ārzemju / bezmaksas | foreign / free of charge | P2 |
+| Adverb | regulāri / pēc tam | regularly / afterwards | P2 |
+| Preposition frame | intervija ar mūziķi; doties uz koncertu; aicināt uz pastaigu mežā | interview with a musician; go to a concert; invite someone for a walk in the forest | P2 |
+| Phrase | Ieeja koncertā ir bez maksas. | Admission to the concert is free. | P1 |
+
 ## 8. Celebrations, invitations and gifts
 
 ### Invitations and gifts: useful words
@@ -447,6 +485,19 @@ Priority is a study guide, not an official exam scale. Rows carry a priority lab
 - **Pagājušajā sestdienā svinējām mammas dzimšanas dienu mājās.** — Last Saturday we celebrated Mum’s birthday at home.
 - **Nākamnedēļ būs mans izlaidums. Es uzaicināšu ģimeni un draugus.** — My graduation is next week. I’ll invite family and friends.
 - **Ko tu uzdāvināji māsai? — Es viņai uzdāvināju grāmatu.** — What did you give your sister? — I gave her a book.
+
+### Coverage additions: party and hosting vocabulary
+
+| Category | Latvian | English / use | Priority |
+|---|---|---|---|
+| Noun | ballīte / torte / šampanietis | party / celebration cake / champagne | P1 |
+| Noun | naktsklubs | nightclub | P2 |
+| Verb | uzņemt viesus | host guests | P2 |
+| Adjective | svinīgs, svinīga | festive, formal | P2 |
+| Adverb | šogad | this year | P1 |
+| Preposition frame | uzaicināt draugus uz ballīti; svinēt kopā ar ģimeni | invite friends to a party; celebrate with family | P1 |
+| Preposition frame | svinēt restorānā; gatavot picas viesiem | celebrate at a restaurant; make pizzas for the guests | P1 |
+| Phrase | Pēc ballītes aizvest viesus uz mājām. | Take the guests home after the party. | P2 |
 
 ## 9. Travel, directions and accommodation
 
@@ -489,6 +540,18 @@ Priority is a study guide, not an official exam scale. Rows carry a priority lab
 - **Es vēlos rezervēt divvietīgu numuru uz divām naktīm.** — I’d like to reserve a double room for two nights.
 - **Vilciens atiet pulksten 10.00 un pienāk pulksten 12.30.** — The train departs at 10:00 and arrives at 12:30.
 
+### Coverage additions: accommodation and return travel
+
+| Category | Latvian | English / use | Priority |
+|---|---|---|---|
+| Noun phrase | viesnīcas numurs | hotel room | P1 |
+| Noun | atvaļinājums / fotoattēls / reģions | vacation / photograph / region | P1 |
+| Verb | izbraukt / atgriezties / pavadīt atvaļinājumu | depart / return / spend a vacation | P1 |
+| Adverb | turp un atpakaļ / tepat | there and back / right here, nearby | P2 |
+| Preposition frame | braukt ar lidmašīnu / laivu; no Rīgas līdz Liepājai | travel by plane / boat; from Riga to Liepāja | P1 |
+| Preposition frame | braukt pa Latviju; būt prom no darba; pie radiem | travel around Latvia; be away from work; at relatives’ | P1 |
+| Phrase | Autobuss izbrauc no biroja un atgriežas vakarā. Ekskursija maksā 35 eiro vienai personai. | The bus leaves from the office and returns in the evening. The excursion costs €35 per person. | P1 |
+
 ## 10. Shopping and goods
 
 ### Shopping: dimensions, colour and quantity
@@ -519,6 +582,19 @@ Priority is a study guide, not an official exam scale. Rows carry a priority lab
 - **Šī jaka ir par dārgu, bet tai ir laba kvalitāte.** — This jacket is too expensive, but it is good quality.
 - **Es maksāšu ar karti. Vai varu saņemt kvīti?** — I’ll pay by card. Can I have a receipt?
 
+### Coverage additions: weight and household goods
+
+| Category | Latvian | English / use | Priority |
+|---|---|---|---|
+| Noun | svars / daudzums / tilpums | weight / quantity / volume | P2 |
+| Noun | tapetes / būvmateriālu veikals | wallpaper / building materials shop | P2 |
+| Noun phrase | atlaide senioriem | discount for seniors | P2 |
+| Noun | izpārdošana | sale | P1 |
+| Verb | iegādāties / svērt | purchase / weigh | P2 |
+| Adjective | smags, smaga; smagi, smagas | heavy | P2 |
+| Adverb | tikai | only | P1 |
+| Preposition frame | kilograms ābolu; ar atlaidi; par kilogramu | a kilogram of apples; at a discount; per kilogram | P1 |
+
 ## 11. Café, restaurant and bar
 
 | Latvian | English | Gender; plural | Priority |
@@ -535,6 +611,17 @@ Priority is a study guide, not an official exam scale. Rows carry a priority lab
 
 - **Mēs rezervējām galdiņu uz pulksten septiņiem.** — We reserved a table for seven o’clock.
 - **Man, lūdzu, dārzeņu zupu un ūdeni.** — Vegetable soup and water for me, please.
+
+### Coverage additions: opening hours and menu details
+
+| Category | Latvian | English / use | Priority |
+|---|---|---|---|
+| Noun | darbadiena / brīvdiena | workday / day off | P1 |
+| Adjective | atvērts, atvērta; slēgts, slēgta | open; closed | P1 |
+| Adverb | darbadienās / nedēļas nogalē | on weekdays / at the weekend | P1 |
+| Preposition frame | atvērts no 10.00 līdz 22.00; slēgts pirmdienās | open from 10:00 to 22:00; closed on Mondays | P1 |
+| Phrase | Kafejnīca ir atvērta; restorāns ir slēgts. | The café is open; the restaurant is closed. | P1 |
+| Phrase | Vai ir brīvs galdiņš diviem? | Is there a table for two available? | P1 |
 
 ## 12. Health and pharmacy
 
@@ -576,6 +663,16 @@ Priority is a study guide, not an official exam scale. Rows carry a priority lab
 - **Vai jums ir zāles pret klepu? — Jā, pilieni maksā piecus eiro.** — Do you have medicine for a cough? — Yes, the drops cost five euros.
 - **Man vajag pierakstīties pie ģimenes ārsta.** — I need to make an appointment with my family doctor.
 
+### Coverage additions: medical appointments
+
+| Category | Latvian | English / use | Priority |
+|---|---|---|---|
+| Noun | veselības centrs / medicīnas centrs | health centre / medical centre | P1 |
+| Verb phrase | izsaukt ārstu uz mājām | call a doctor to one’s home | P1 |
+| Verb phrase | pierakstīties uz vizīti | make an appointment | P1 |
+| Adverb | mājās | at home | P1 |
+| Preposition frame | zāles pret sāpēm; piezvanīt uz klīniku | medicine for pain; phone the clinic | P1 |
+
 ## 13. Everyday services
 
 | Latvian | English | Gender; plural | Common phrase | Priority |
@@ -595,6 +692,17 @@ Priority is a study guide, not an official exam scale. Rows carry a priority lab
 - **Man vajag salabot apavu zoli. Cik tas maksās?** — I need to repair a shoe sole. How much will it cost?
 - **Vai varu samainīt eiro pret dolāriem?** — Can I exchange euros for dollars?
 
+### Coverage additions: repair and service tasks
+
+| Category | Latvian | English / use | Priority |
+|---|---|---|---|
+| Noun | sadzīves tehnika / ātrumkārba / bremzes / apavu zole | household appliance(s) / gearbox / brakes / shoe sole | P1 |
+| Noun | valūta / pakalpojums | currency / service | P2 |
+| Verb | regulēt bremzes; salabot ātrumkārbu; griezt un krāsot matus; salabot tehniku | adjust brakes; repair a gearbox; cut and dye hair; repair an appliance | P1 |
+| Adjective | salūzis, salūzusi | broken (equipment) | P2 |
+| Adverb | steidzami | urgently | P2 |
+| Preposition frame | pie friziera; nosūtīt pa pastu; samainīt eiro pret dolāriem | at the hairdresser’s; send by post; exchange euros for dollars | P1 |
+
 ## 14. Transport and traffic
 
 | Latvian | English | Gender; plural | Priority |
@@ -613,6 +721,18 @@ Priority is a study guide, not an official exam scale. Rows carry a priority lab
 - **Kur ir tuvākā autobusa pietura? — Aiz stūra, pie veikala.** — Where is the nearest bus stop? — Around the corner, by the shop.
 - **Es braucu uz darbu ar tramvaju. Brauciens ilgst divdesmit minūtes.** — I go to work by tram. The journey takes twenty minutes.
 - **Autobuss kavē desmit minūtes.** — The bus is ten minutes late.
+
+### Coverage additions: railway station announcements
+
+| Category | Latvian | English / use | Priority |
+|---|---|---|---|
+| Noun | dzelzceļa stacija / biļešu kase | railway station / ticket office | P1 |
+| Noun | izeja / stāvs / platforma | exit / floor / platform | P1 |
+| Noun | kavēšanās / neērtības | delay / inconvenience | P2 |
+| Verb | paziņot / kavēties | announce / be delayed | P1 |
+| Adverb | aptuveni / uzreiz | approximately / immediately | P2 |
+| Preposition frame | otrajā stāvā; pie biļešu kases; vilciens uz Daugavpili | on the second floor; by the ticket office; train to Daugavpils | P1 |
+| Phrase | Remonta dēļ vilciens kavējas. Atvainojamies par neērtībām. | The train is delayed because of repairs. We apologise for the inconvenience. | P2 |
 
 ---
 
