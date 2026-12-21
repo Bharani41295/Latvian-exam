@@ -191,7 +191,7 @@ Priority is a study guide, not an official exam scale. Rows carry a priority lab
 | specialitāte | speciality, field | f.; specialitātes | mana specialitāte ir… | **Mana specialitāte ir medicīna.** — My field is medicine.<br>**Kādu specialitāti tu studē?** — What field are you studying?<br>**Viņa izvēlējās ārsta specialitāti.** — She chose the medical profession. | P2 |
 | eksāmens | exam | m.; eksāmeni | gatavoties eksāmenam | **Eksāmens ir nākamajā nedēļā.** — The exam is next week.<br>**Es gatavojos latviešu valodas eksāmenam.** — I am preparing for the Latvian exam.<br>**Pēc eksāmena iesim uz kafejnīcu.** — After the exam, we will go to a café. | P1 |
 | semestris | semester | m.; semestri | šajā semestrī | **Šajā semestrī apmeklēju piecus kursus.** — I am taking five courses this semester.<br>**Semestris sākas septembrī.** — The semester starts in September.<br>**Eksāmeni ir semestra beigās.** — Exams are at the end of the semester. | P2 |
-| diploms | diploma | m.; diplomi | saņemt diplomu | **Viņa saņēma diplomu jūnijā.** — She received her diploma in June.<br>**Diploms ir mapē uz galda.** — The diploma is in a folder on the table.<br>**Pēc studijām diploms būs vajadzīgs, meklējot darbu.** — After studying, the diploma will be needed when looking for work. | P2 |
+| diploms | diploma | m.; diplomi | saņemt diplomu | **Viņa saņēma diplomu jūnijā.** — She received her diploma in June.<br>**Diploms ir mapē uz galda.** — The diploma is in a folder on the table.<br>**Ar diplomu viņš var meklēt darbu.** — He can look for a job with his diploma. | P2 |
 
 ### Education and language details
 
