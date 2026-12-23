@@ -1,4 +1,4 @@
-﻿# Latvian A2 Exam: Independent Syllabus and Sample-Paper Vocabulary Analysis
+# Latvian A2 Exam: Independent Syllabus and Sample-Paper Vocabulary Analysis
 
 ## Scope and method
 
@@ -8,7 +8,31 @@ Useful A1 foundations were checked against the 12 lesson vocabulary PDFs in `Lat
 
 Each topic now has one merged vocabulary list. Entries are deduplicated by Latvian headword within each topic; separate phrases and inflected forms are retained when they add useful information. Common function words may still appear under more than one topic where the use differs.
 
-## 1. Personal information
+## Index
+
+- **Pamatinformācija par personu**
+  - [1.1 Personal details](#11-personal-details)
+  - [1.2 Family information](#12-family-information)
+  - [1.3 Home and place of residence](#13-home-and-place-of-residence)
+- **Izglītība un darbs**
+  - [2.1 Education and language learning](#21-education-and-language-learning)
+  - [2.2 Professional activities](#22-professional-activities)
+- **Svarīgas darbības ikdienā**
+  - [3.1 Time periods and weather](#31-time-periods-and-weather)
+  - [3.2 Household chores and pets](#32-household-chores-and-pets)
+  - [3.3 Meals and food](#33-meals-and-food)
+- **Brīvais laiks**
+  - [4.1 Recreation, hobbies, and ways of obtaining information](#41-recreation-hobbies-and-ways-of-obtaining-information)
+  - [4.2 Celebrations and holidays](#42-celebrations-and-holidays)
+  - [4.3 Sports](#43-sports)
+  - [4.4 Travel](#44-travel)
+- **Dažādi pakalpojumi**
+  - [5.1 Shopping](#51-shopping)
+  - [5.2 At a café, restaurant, or bar](#52-at-a-caf-restaurant-or-bar)
+  - [5.3 Health](#53-health)
+  - [5.4 Other services](#54-other-services)
+  - [5.5 Transport and traffic](#55-transport-and-traffic)
+## Pamatinformācija par personu
 
 ### 1.1 Personal details
 
