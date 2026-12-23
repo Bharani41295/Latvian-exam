@@ -14,6 +14,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 
 **Merged topic vocabulary**
 
+
 **Nouns**
 
 - vārds (name/word, m.).
@@ -29,6 +30,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - informācija (information, f.).
 - dati (data, m. pl.).
 
+
 **Verbs**
 
 - saukt (to call/name).
@@ -37,11 +39,12 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - rakstīt (to write).
 - norādīt (to state).
 - *uzrāda, uzrāda* → uzrādīt (show/present).
-- *uzraksta, uzrakstiet* → uzrakstīt (write).
+
 - *dzīvojat, dzīvo, dzīvoja* → dzīvot (live).
 - *ir, esmu, esi, bija, būtu, būs* → būt (be).
-- *sniedziet, sniegt* → sniegt (provide).
+- sniegt (provide).
 - *formulē* → formulēt (formulate).
+
 
 **Adjectives**
 
@@ -52,6 +55,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *personu apliecinošu* → personu apliecinošs/apliecinoša (identifying).
 - *skaidru* → skaidrs/skaidra (clear).
 - *precīzu* → precīzs/precīza (precise).
+
 
 **Adverbs**
 
@@ -64,6 +68,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *kā* (how).
 - *pašreiz* (currently).
 
+
 **Prepositions**
 
 - no + genitive (from, e.g. *no Latvijas*).
@@ -73,6 +78,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *pie* (at/to).
 - *pēc* (after).
 - *līdz* (until/to).
+
 
 **Other useful words and phrases**
 
@@ -96,6 +102,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 
 **Merged topic vocabulary**
 
+
 **Nouns**
 
 - ģimene (family, f.).
@@ -117,6 +124,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - draudzene (friend, f.).
 - dzimšanas diena (birthday, f.).
 
+
 **Verbs**
 
 - dzīvot (live).
@@ -137,6 +145,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *gribēja, grib* → gribēt (want).
 - *lūdz* → lūgt (ask/request).
 
+
 **Adjectives**
 
 - precējies/precējusies (married).
@@ -149,6 +158,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *aktīva* → aktīvs/aktīva (active).
 - *jaunākā* → jaunāks/jaunāka (younger).
 - *laba* → labs/laba (good).
+
 
 **Adverbs**
 
@@ -164,6 +174,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *ārā* (outside).
 - *vakarā* (in the evening).
 
+
 **Prepositions**
 
 - ar + instrumental (usually accusative-shaped in the singular) (with).
@@ -176,6 +187,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *uz* (to).
 - *bez* (without).
 - *līdz* (until).
+
 
 **Other useful words and phrases**
 
@@ -196,6 +208,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 
 **Merged topic vocabulary**
 
+
 **Nouns**
 
 - dzīvesvieta (place of residence, f.).
@@ -215,6 +228,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - dzīvokļa īpašnieks (apartment owner, m.).
 - mājas īpašnieks (homeowner, m.).
 
+
 **Verbs**
 
 - dzīvot (live).
@@ -232,6 +246,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *dzīvot* → dzīvot (live).
 - *patīk* → patikt (like).
 
+
 **Adjectives**
 
 - ērts/ērta (comfortable).
@@ -242,6 +257,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *jauno, jaunas* → jauns/jauna (new).
 - *augsta* → augsts/augsta (high).
 - *tuvākā* → tuvāks/tuvāka (nearest).
+
 
 **Adverbs**
 
@@ -254,6 +270,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *te* (here).
 - *tur* (there).
 
+
 **Prepositions**
 
 - *uz* (to/on).
@@ -264,6 +281,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *līdz* (until/to).
 - *bez* (without).
 - *pa* (through/along, in fixed route expressions).
+
 
 **Other useful words and phrases**
 
@@ -304,144 +322,58 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - valoda (language, f.).
 - valodu prasme (language skill, f.).
 - kurss (course, m.).
-- universitāte (university, f.).
-- students (student, m.).
-- skolotājs (teacher, m.).
-- skolotāja (teacher, f.).
 - lekcija (lecture, f.).
 - eksāmens (exam, m.).
-- jautājums (question, m.).
-- atbilde (answer, f.).
+- medicīna (medicine, f.).
 
 **Verbs**
 
-- mācīties (study/learn).
-- studēt (study at a higher-education institution).
+- mācīties (study/learn; paper forms *mācījās, mācies*).
+- studēt (study at a higher-education institution; paper form *studēs*).
 - mācīt (teach).
 - apgūt (learn/master).
 - prast (know how to).
-- iegūt (obtain).
-- patikt/nepatikt (like/dislike).
 - apmeklēt (attend).
-- *lasiet, lasīt* → lasīt (read).
-- *klausieties* → klausīties (listen).
-- *izvēlieties, izvēlas* → izvēlēties (choose).
-- *ievelciet, ievelk* → ievilkt (draw/fill in).
-- *atzīmējiet, atzīmē* → atzīmēt (mark).
-- *studēs* → studēt (study).
-- *mācījās, mācies, mācies un mācies* → mācīties (study).
-- *kavēt* → kavēt (miss/be late for).
-- *formulējiet, formulē* → formulēt (formulate).
-- *iegūt, iegūst* → iegūt (obtain).
-- *paskaidrot* → paskaidrot (explain).
-- *izprot* → izprast (understand). *izlasiet* → izlasīt (read).
-- *rakstiet, uzrakstiet, uzraksta* → rakstīt/uzrakstīt (write).
-- *uzdodiet, uzdod* → uzdot (ask).
-- *atbildiet, jāatbild* → atbildēt (answer).
-- *uzrāda* → uzrādīt (show/present).
-- *izsniedz* → izsniegt (issue).
-- *autentificējas* → autentificēties (authenticate).
-- *pildītu, pilda* → pildīt (complete).
-- *aizpilda* → aizpildīt (fill in).
-- *izmanto* → izmantot (use).
-- *jāievēro* → ievērot (follow/observe).
-- *pārkāpj* → pārkāpt (violate).
-- *sastāda* → sastādīt (draw up).
-- *izraida* → izraidīt (expel).
-- *saprot, saprast* → saprast (understand).
-- *spēj* → spēt (be able).
-- *pierakstīt* → pierakstīt (write down).
-- *aprakstīt* → aprakstīt (describe).
-- *pamatot* → pamatot (justify).
-- *pastāstīt* → pastāstīt (tell).
-- *veidot* → veidot (create).
-- *atkārtot* → atkārtot (repeat).
-- *vērtē* → vērtēt (assess).
-- *atbilst* → atbilst (match/be relevant).
-- *drīkst izmantot* → drīkstēt (be permitted).
-- *izpildīt* → izpildīt (complete/fulfil).
-- *ieteikt* → ieteikt (recommend).
-- *informējam* → informēt (inform).
-- *jāsaprot* → saprast (must understand).
-- *uztvert* → uztvert (perceive).
-- *jāizvēlas* → izvēlēties (must choose).
-- *jāatzīmē* → atzīmēt (must mark).
-- *jāievelk* → ievilkt (must fill in).
-- *aprakstiet* → aprakstīt (describe).
+- patikt/nepatikt (like/dislike).
+- runāt (speak).
+- saprast (understand).
+- kavēt (miss/be late for; paper context: *kavēt lekciju*).
 
 **Adjectives**
 
-- *īsu.
-- īsā.
-- īsi* → īss/īsa (short); *vienkāršu.
-- vienkāršā* → vienkārš/vienkārša (simple); *svarīgākās* → svarīgs/svarīga (important); *nezināmu* → nezināms/nezināma (unknown); *plašāks.
-- sarežģītāks* → plašāks/plašāka.
-- sarežģītāks/sarežģītāka (broader, more complex); *pareizo.
-- pareizais* → pareizs/pareiza (correct); *nepareizs* → nepareizs/nepareiza (incorrect); *atbilstošo* → atbilstošs/atbilstoša (appropriate); *liekas* → lieks/lieka (extra/unused); *kopējais* → kopējs/kopēja (total); *maksimālais* → maksimāls/maksimāla (maximum); *minimālais* → minimāls/minimāla (minimum); *mobilais* → mobilais/mobilā (mobile); *izveidoto* → izveidots/izveidota (created); *izsniegtos* → izsniegts/izsniegta (issued); *tehniskas* → tehnisks/tehniska (technical); *neliela* → neliels/neliela (small/modest); *galveno* → galvenais/galvenā (main); *biežāk lietotā* → biežāk lietots/lietota (more commonly used).
-- *īsu, īsā, īsi* → īss/īsa (short).
-- *vienkāršu, vienkāršā* → vienkāršs/vienkārša (simple).
-- *svarīgākās* → svarīgs/svarīga (important).
-- *nezināmu* → nezināms/nezināma (unknown).
-- *plašāks, sarežģītāks* → plašāks/plašāka, sarežģītāks/sarežģītāka (broader, more complex).
-- *pareizo, pareizais* → pareizs/pareiza (correct).
-- *nepareizs* → nepareizs/nepareiza (incorrect).
-- *atbilstošo* → atbilstošs/atbilstoša (appropriate).
-- *liekas* → lieks/lieka (extra/unused).
+- interesants/interesanta (interesting).
+- grūts/grūta (difficult).
+- viegls/viegla (easy).
+- augstāks/augstāka (higher).
+- profesionāls/profesionāla (professional).
+- svešs/sveša (foreign).
 
 **Adverbs**
 
 - labi (well).
 - slikti (badly).
+- bieži (often).
 - ilgi (for a long time).
-- cik ilgi (how long).
-- jau (already).
-- vēl (still); *elektroniski* (electronically).
-- *rakstiski* (in writing).
-- *kl?tien?* (in person).
-- *patst?v?gi* (independently).
-- *v?lreiz* (once again).
-- *da?k?rt* (sometimes).
-- *?si* (briefly).
-- *bie??k* (more often).
-- *galvenok?rt* (mainly).
-- *fragmentāri* (fragmentarily).
-- *skaidri* (clearly).
-- *neizvērsti* (briefly/not at length).
-- *kur* (where).
-- *dažkārt* (sometimes).
-- *atbilstīgi* (in accordance).
-- *lēnā tempā* (at a slow pace).
+- vēlreiz (again).
+- patstāvīgi (independently).
 
 **Prepositions**
 
-- par + accusative (about/as, e.g. *mācīties par pavāru*).
-- pēc + genitive (after).
-- uz + accusative (to).
+- par + accusative (about/as).
 - no + genitive (from).
-- līdz + dative (until).
-- *ar* (with/by).
+- līdz + dative (until/to).
+- uz + accusative (to/toward).
+- ar + instrumental (with/by).
 
 **Other useful words and phrases**
 
-- mācību gads (school year, m.).
-- klase (class/classroom, f.).
-- mājasdarbs (homework, m.).
-- atzīme (grade, f.).
-- valodas kurss (language course, m.).
-- *Man patīk…* (I like…).
-- *Es mācos…* (I am studying…).
-- skolnieks/skolniece (school pupil, m./f.).
-- grāmata (book, f.).
-- lasīt (read).
-- rakstīt (write).
-- saprast (understand).
-- atbildēt (answer).
-- grūts/grūta (difficult).
-- viegls/viegla (easy).
-
+- *Kur jūs mācāties?* (Where do you study?).
+- *Kādas valodas jūs protat?* (Which languages do you know?).
+- *Man patīk mācīties…* (I like studying…).
 ### 2.2 Professional activities
 
 **Merged topic vocabulary**
+
 
 **Nouns**
 
@@ -465,6 +397,9 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - kolēģe (colleague, f.).
 - pienākums (duty, m.).
 
+- darbinieks/darbiniece (employee, m./f.).
+- dokuments (document, m.).
+
 **Verbs**
 
 - strādāt (work).
@@ -486,11 +421,11 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *piedāvā* → piedāvāt (offer).
 - *organizējam* → organizēt (organize).
 - *ierodoties* → ierasties (arrive).
-- *kārto* → kārtot (take/arrange.
-- in context, tidy).
+- *kārto* → kārtot (tidy/put in order).
 - *sāku* → sākt (begin).
 - *domāt* → domāt (think).
 - *kļūs* → kļūt (become).
+
 
 **Adjectives**
 
@@ -505,6 +440,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *tehniskas* → tehnisks/tehniska (technical).
 - *izveidoto* → izveidots/izveidota (created).
 - *izsniegtos* → izsniegts/izsniegta (issued).
+
 
 **Adverbs**
 
@@ -522,6 +458,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *tikai* (only).
 - *vēl vienu reizi* (once again).
 
+
 **Prepositions**
 
 - uz + accusative (to).
@@ -532,6 +469,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - pa + accusative (along/through).
 - *pirms* + genitive (before).
 - *pēc* + genitive (after).
+
 
 **Other useful words and phrases**
 
@@ -550,6 +488,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 ### 3.1 Time periods and weather
 
 **Merged topic vocabulary**
+
 
 **Nouns**
 
@@ -572,6 +511,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - pulkstenis (clock, m.).
 - temperatūra (temperature, f.).
 
+
 **Verbs**
 
 - būt (be).
@@ -590,6 +530,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *atiet, aties* → atiet (depart).
 - *sāks rādīt* → sākt/rādīt (begin showing).
 
+
 **Adjectives**
 
 - silts/silta (warm).
@@ -605,6 +546,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *tuvākā* → tuvāks/tuvāka (nearer/nearest).
 - *garu* → garš/gara (long).
 - *divas, trīs* are numerals, not adjectives here, *nākamajā* → nākamais/nākamā (next).
+
 
 **Adverbs**
 
@@ -623,6 +565,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *cik ilgi* (how long).
 - *tiešām* (really).
 
+
 **Prepositions**
 
 - no + genitive (from).
@@ -632,6 +575,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - pa + accusative (through/during a period).
 - *uz* (to).
 - *ar* (by/with).
+
 
 **Other useful words and phrases**
 
@@ -643,7 +587,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - ziema (winter, f.).
 - *Cikos tas sākas?* (What time does it start?).
 - *Cik ilgi tas ilgst?* (How long does it last?).
-- nedē?a (week, f.).
+- nedēļa (week, f.).
 - grāds (degree, m.).
 - vējš (wind, m.).
 - saule (sun, f.).
@@ -653,6 +597,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 ### 3.2 Household chores and pets
 
 **Merged topic vocabulary**
+
 
 **Nouns**
 
@@ -671,6 +616,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - darbs (task/work, m.).
 - ēdiens (food, m.).
 - trauks (dish, m.).
+
 
 **Verbs**
 
@@ -691,6 +637,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *darīsi* → darīt (do).
 - *pavadīt* → pavadīt (spend time).
 
+
 **Adjectives**
 
 - tīrs/tīra (clean).
@@ -700,6 +647,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - mazs/maza (small).
 - *lielā* → liels/liela (big).
 - *neliela* → neliels/neliela (small/modest).
+
 
 **Adverbs**
 
@@ -712,6 +660,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *vakarā* (in the evening).
 - *visu dienu* (all day).
 
+
 **Prepositions**
 
 - ar + instrumental (usually accusative-shaped in the singular) (with).
@@ -720,6 +669,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - pie + genitive (at/to).
 - *pēc* (after).
 - *uz* (to).
+
 
 **Other useful words and phrases**
 
@@ -734,13 +684,14 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - zivs (fish, f.).
 - ledusskapis (refrigerator, m.).
 - galds (table, m.).
-- kr?sls (chair, m.).
+- krēsls (chair, m.).
 - tīrēt (clean).
-- mazg?t (wash).
+- mazgāt (wash).
 
 ### 3.3 Meals and food
 
 **Merged topic vocabulary**
+
 
 **Nouns**
 
@@ -764,6 +715,12 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - eiro (euro, m.).
 - cents (cent, m.).
 
+- lasis (salmon, m.).
+- šokolāde (chocolate, f.).
+- kūka (cake, f.).
+- sula (juice, f.).
+- salāti (salad, m. pl.).
+
 **Verbs**
 
 - ēst (eat).
@@ -781,6 +738,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *garšo* is not used in the paper’s menu text.
 - *maksā* → maksāt (cost).
 
+
 **Adjectives**
 
 - garšīgs/garšīga (tasty).
@@ -794,6 +752,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *dažādu* → dažāds/dažāda (various).
 - *interesantāki* → interesants/interesanta (more interesting).
 
+
 **Adverbs**
 
 - garšīgi (tastily).
@@ -806,6 +765,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *tikai* (only).
 - *neparasti* (unusually).
 
+
 **Prepositions**
 
 - ar + instrumental (usually accusative-shaped in the singular) (with).
@@ -815,6 +775,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - no + genitive (from).
 - *līdz* (until).
 - *uz* (to).
+
 
 **Other useful words and phrases**
 
@@ -832,13 +793,14 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - kafija (coffee, f.).
 - tēja (tea, f.).
 - ābols (apple, m.).
-- vīrēt (boil/cook).
-- s???/s??a (salty).
+- vārīt (boil/cook).
+- sāļš/sāļa (salty).
 - skābs/skāba (sour).
 
 ### 4.1 Recreation, hobbies, and ways of obtaining information
 
 **Merged topic vocabulary**
+
 
 **Nouns**
 
@@ -865,6 +827,17 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - informācija (information, f.).
 - koncerts (concert, m.).
 
+- virsraksts (headline, m.).
+- aktieris (actor, m.).
+- mūziķe/mūziķis (musician, f./m.).
+- festivāls (festival, m.).
+- sarunu temats (discussion topic, m.).
+- detektīvromāns (detective novel, m.).
+- kolekcija (collection, f.).
+- konfekšu papīriņš (candy wrapper, m.).
+- intervija (interview, f.).
+- Rīga (Riga, capital city, f.; paper form *Rīgā*).
+
 **Verbs**
 
 - atpūsties (rest).
@@ -872,6 +845,8 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - klausīties (listen).
 - lasīt (read).
 - apmeklēt (visit/attend).
+- aicināt (invite; paper form *aicina*).
+- atklāt (open/unveil; paper form *atklāja*).
 - interesēt (interest).
 - iegūt (obtain).
 - slēpot (ski).
@@ -880,7 +855,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - makšķerēt (fish).
 - *lasa, lasīt* → lasīt (read).
 - *skatīties* → skatīties (watch).
-- *klausieties* → klausīties (listen).
+
 - *interesē* → interesēt (interest).
 - *krāj* → krāt (collect/save).
 - *nodarbojas* → nodarboties (engage in).
@@ -893,7 +868,8 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *atpūšaties* → atpūsties (rest).
 - *rādīt* → rādīt (show).
 - *viesojās* → viesoties (visit/stay as a guest).
-- *nepalaidiet* → nepalaist (do not miss).
+
+
 
 **Adjectives**
 
@@ -908,6 +884,13 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *interesantas* → interesants/interesanta (interesting).
 - *skaista, skaistu* → skaists/skaista (beautiful).
 - *piecgadīgā* → piecgadīgs/piecgadīga (five-year-old).
+
+- etnogrāfisks/etnogrāfiska (ethnographic; paper form *etnogrāfiskais*).
+- moderns/moderna (modern; plural paper form *moderni*).
+- slavens/slavena (famous; paper form *slavens*).
+- amerikāņu (American; indeclinable).
+- savs/sava (own; paper form *savu*).
+- viss/visa (all/whole; feminine dative paper form *visai*).
 
 **Adverbs**
 
@@ -925,6 +908,8 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *tepat* (right here).
 - *tiešām* (really).
 
+- šogad (this year).
+
 **Prepositions**
 
 - pie + genitive (by/at).
@@ -936,6 +921,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *bez* (without).
 - *pēc* (after).
 
+
 **Other useful words and phrases**
 
 - pasākums (event, m.).
@@ -946,19 +932,20 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *Ko jūs darāt brīvajā laikā?* (What do you do in your free time?).
 - *Man patīk lasīt…* (I like reading…).
 - avīze (newspaper, f.).
-- ?urn?ls (magazine, m.).
+- žurnāls (magazine, m.).
 - dators (computer, m.).
-- datorsp?le (computer game, f.).
+- datorspēle (computer game, f.).
 - filma (film, f.).
 - dziesma (song, f.).
 - mūzika (music, f.).
-- skat?ties (watch); paper form(s): klaus.
-- apmekl?t (visit/attend); paper form(s): dzied.
-- sp?l?t (play).
+- skatīties (watch).
+- apmeklēt (visit/attend).
+- spēlēt (play).
 
 ### 4.2 Celebrations and holidays
 
 **Merged topic vocabulary**
+
 
 **Nouns**
 
@@ -975,6 +962,13 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - apsveikums (greeting/congratulation, m.).
 - viesis (guest, m.).
 - ģimene (family, f.).
+
+- vārda diena (name day, f.).
+- ballīte (party, f.).
+- šampanietis (champagne, m.).
+- pica (pizza, f.).
+- naktsklubs (nightclub, m.).
+- smaržas (perfume, f. pl.).
 
 **Verbs**
 
@@ -1005,6 +999,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *atvadieties* → atvadīties (say goodbye).
 - *sasveicinieties* → sasveicināties (greet one another).
 
+
 **Adjectives**
 
 - priecīgs/priecīga (happy).
@@ -1016,6 +1011,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *laba* → labs/laba (good).
 - *jaunas* → jauns/jauna (new).
 - *interesanta* → interesants/interesanta (interesting).
+
 
 **Adverbs**
 
@@ -1029,6 +1025,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *diemžēl* (unfortunately).
 - *noteikti* (certainly).
 
+
 **Prepositions**
 
 - uz + accusative (to, for an invitation).
@@ -1038,6 +1035,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - no + genitive (from).
 - *par* (about).
 - *bez* (without).
+
 
 **Other useful words and phrases**
 
@@ -1055,6 +1053,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 ### 4.3 Sports
 
 **Merged topic vocabulary**
+
 
 **Nouns**
 
@@ -1074,6 +1073,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - lekcija (lecture, f.).
 - eksāmens (exam, m.).
 
+
 **Verbs**
 
 - sportot (do sports).
@@ -1092,6 +1092,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *skatīties* → skatīties (watch).
 - *patīk* → patikt (like).
 
+
 **Adjectives**
 
 - sportisks/sportiska (sporty).
@@ -1101,6 +1102,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *aktīva* → aktīvs/aktīva (active).
 - *jaunākā* → jaunāks/jaunāka (younger).
 - *populārākie* → populārs/populāra (most popular).
+
 
 **Adverbs**
 
@@ -1113,6 +1115,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *daudz* (a lot).
 - *visvairāk* (most).
 
+
 **Prepositions**
 
 - ar + instrumental (usually accusative-shaped in the singular) (with/by).
@@ -1120,6 +1123,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - pie + genitive (by/at).
 - uz + accusative (to).
 - *pēc* (after).
+
 
 **Other useful words and phrases**
 
@@ -1138,6 +1142,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 ### 4.4 Travel
 
 **Merged topic vocabulary**
+
 
 **Nouns**
 
@@ -1167,6 +1172,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - septembris (September, m.).
 - stunda (hour, f.).
 
+
 **Verbs**
 
 - ceļot (travel).
@@ -1192,6 +1198,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *varēsiet* → varēt (be able to).
 - *viesojās* → viesoties (visit/stay as a guest).
 
+
 **Adjectives**
 
 - skaists/skaista (beautiful).
@@ -1206,6 +1213,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *interesantas* → interesants/interesanta (interesting).
 - *piecgadīgā* → piecgadīgs/piecgadīga (five-year-old).
 - *tuvākā* → tuvāks/tuvāka (nearest).
+
 
 **Adverbs**
 
@@ -1225,6 +1233,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *šoreiz* (this time).
 - *tāpat* (just/as usual).
 
+
 **Prepositions**
 
 - uz + accusative (to).
@@ -1235,6 +1244,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - pie + genitive (at/by).
 - *pēc* (after).
 - *par* (about).
+
 
 **Other useful words and phrases**
 
@@ -1260,6 +1270,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 
 **Merged topic vocabulary**
 
+
 **Nouns**
 
 - veikals (shop, m.).
@@ -1283,6 +1294,9 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - cents (cent, m.).
 - numurs (number/size, m.).
 
+- gadatirgus (fair, m.).
+- apavs (shoe, m.; plural *apavi*).
+
 **Verbs**
 
 - iepirkties (shop).
@@ -1301,6 +1315,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *piedāvā* → piedāvāt (offer).
 - *pērkat* → pirkt (buy).
 
+
 **Adjectives**
 
 - krāsains/krāsaina (colourful).
@@ -1317,6 +1332,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *lielā* → liels/liela (large).
 - *skaistus* → skaists/skaista (beautiful).
 
+
 **Adverbs**
 
 - biežāk (more often).
@@ -1328,6 +1344,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *šodien* (today).
 - *katru darbadienu* (every workday).
 
+
 **Prepositions**
 
 - par + accusative (for/about).
@@ -1336,6 +1353,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - līdz + dative (up to/until).
 - ar + instrumental (usually accusative-shaped in the singular) (with/by).
 - *uz* (to).
+
 
 **Other useful words and phrases**
 
@@ -1355,6 +1373,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 
 **Merged topic vocabulary**
 
+
 **Nouns**
 
 - kafejnīca (café, f.).
@@ -1371,9 +1390,9 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - tauta (people/nation, f.).
 - cena (price, f.).
 - viesis (guest, m.).
-- uzdevums (task, m.).
 - zupa (soup, f.).
 - nosaukums (name/title, m.).
+
 
 **Verbs**
 
@@ -1393,6 +1412,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *cepsim* → cept (bake).
 - *izskatās* → izskatīties (look/appear).
 
+
 **Adjectives**
 
 - garšīgs/garšīga (tasty).
@@ -1408,6 +1428,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *interesantāki* → interesants/interesanta (more interesting).
 - *slēgts* → slēgts/slēgta (closed).
 
+
 **Adverbs**
 
 - labprāt (gladly).
@@ -1421,6 +1442,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *neparasti* (unusually).
 - *arī* (also).
 
+
 **Prepositions**
 
 - par + accusative (for/about).
@@ -1430,6 +1452,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - līdz + dative (until).
 - *no* (from).
 - *uz* (to).
+
 
 **Other useful words and phrases**
 
@@ -1443,6 +1466,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 ### 5.3 Health
 
 **Merged topic vocabulary**
+
 
 **Nouns**
 
@@ -1470,6 +1494,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - piliens (drop, m.).
 - tablete (tablet, f.).
 
+
 **Verbs**
 
 - sāpēt (hurt).
@@ -1492,6 +1517,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *dodiet* → dot (give).
 - *atvainojiet, atvainojamies* → atvainoties (apologize/excuse).
 
+
 **Adjectives**
 
 - vesels/vesela (healthy).
@@ -1504,6 +1530,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *paaugstināta* → paaugstināts/paaugstināta (elevated).
 - *augsta* → augsts/augsta (high).
 
+
 **Adverbs**
 
 - ļoti (very).
@@ -1515,6 +1542,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *rīt* (tomorrow).
 - *visu dienu* (all day).
 
+
 **Prepositions**
 
 - pret + accusative (for/against, e.g. *zāles pret klepu*).
@@ -1525,6 +1553,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *pēc* (after).
 - *ar* (with).
 - *no* (from).
+
 
 **Other useful words and phrases**
 
@@ -1545,6 +1574,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 ### 5.4 Other services
 
 **Merged topic vocabulary**
+
 
 **Nouns**
 
@@ -1577,6 +1607,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - izeja (exit, f.).
 - stacija (station, f.).
 
+
 **Verbs**
 
 - griezt (cut).
@@ -1601,6 +1632,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *atvainojamies* → atvainoties (apologize).
 - *nosūtīt* → nosūtīt (send off).
 
+
 **Adjectives**
 
 - salūzis/salūzusi (broken).
@@ -1611,6 +1643,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *derīgu* → derīgs/derīga (valid).
 - *tuvākā* → tuvs/tuvāka (nearest).
 - *sagādātajām* → sagādāts/sagādāta (caused/provided, in a fixed apology phrase).
+
 
 **Adverbs**
 
@@ -1623,6 +1656,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *tur* (there).
 - *pašreiz* (currently).
 
+
 **Prepositions**
 
 - par + accusative (for/about).
@@ -1633,6 +1667,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - pēc + genitive (after).
 - *bez* (without).
 - *pie* (at/to).
+
 
 **Other useful words and phrases**
 
@@ -1650,6 +1685,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 ### 5.5 Transport and traffic
 
 **Merged topic vocabulary**
+
 
 **Nouns**
 
@@ -1673,6 +1709,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - stacija (station, f.).
 - izeja (exit, f.).
 
+
 **Verbs**
 
 - braukt (travel/drive).
@@ -1690,6 +1727,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *kavēja* → kavēt (be delayed).
 - *atrodas* → atrasties (be located).
 
+
 **Adjectives**
 
 - sabiedrisks/sabiedriska (public).
@@ -1701,6 +1739,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *otrajā* → otrais/otrā (second).
 - *tuvākā* → tuvāks/tuvāka (nearest).
 - *skaistu* → skaists/skaista (beautiful), *cienījamie* → cienījams/cienījama (dear/respected).
+
 
 **Adverbs**
 
@@ -1714,6 +1753,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - *tur* (there).
 - *tepat* (right here).
 
+
 **Prepositions**
 
 - ar + instrumental (usually accusative-shaped in the singular) (by/with).
@@ -1723,6 +1763,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - pa + accusative (along/through).
 - pie + genitive (at/by).
 - *pēc* (after).
+
 
 **Other useful words and phrases**
 
@@ -1743,55 +1784,7 @@ Each topic now has one merged vocabulary list. Entries are deduplicated by Latvi
 - augšā (upstairs/up).
 - lejā (downstairs/down).
 
-## Full-paper exact-form audit: instructions and task language
 
-I checked extracted text from PDF pages 1–34 in order, including opening instructions, reading/listening tasks, writing and speaking prompts, answer and scoring pages, and the final audio transcript. The topic sections give vocabulary by base form; this index records task-command surface forms that are easy to miss when reading topic lists. Page numbers below refer to PDF pages.
 
-### Command verbs and exact forms
-
-- **atbildēt** (answer): *Atbildiet* (polite/plural imperative; p. 3).
-- **atzīmēt** (mark): *Atzīmējiet* (polite/plural imperative; pp. 3, 10–11, 32).
-- **iegaumēt** (memorize): *IEGAUMĒJIET* (polite/plural imperative; p. 3).
-- **ievilkt** (draw/insert): *Ievelciet/ievelciet* (polite/plural imperative; pp. 3, 12, 33).
-- **lasīt** (read): *Lasiet* (polite/plural imperative; pp. 3, 13, 16, 19).
-- **rakstīt** (write): *Rakstiet* (polite/plural imperative; p. 3); *rakstīt* (infinitive; p. 19).
-- **uzdot** (ask): *Uzdodiet/UZDODIET* (polite/plural imperative; pp. 3, 23).
-- **izlasīt** (read through): *Izlasiet* (polite/plural imperative; pp. 10–12, 32–33).
-- **atrast** (find): *Atrodiet* (polite/plural imperative; p. 15); *atradīsiet* (future, 2nd person plural; pp. 13, 25).
-- **aplūkot** (look at): *Aplūkojiet* (polite/plural imperative; pp. 18, 29).
-- **uzrakstīt** (write down): *Uzrakstiet/uzrakstiet* (polite/plural imperative; pp. 18, 20, 29–30).
-- **sniegt** (provide): *sniedziet* (polite/plural imperative; pp. 18, 29).
-- **pastāstīt** (tell): *pastāstiet* (polite/plural imperative; pp. 20, 30).
-- **raksturot** (describe/characterize): *raksturojiet* (polite/plural imperative; pp. 20, 30).
-- **aprakstīt** (describe): *Aprakstiet* (polite/plural imperative; p. 22).
-- **runāt** (speak/talk): *Runājiet* (polite/plural imperative; p. 22).
-- **uzzināt** (find out): *Uzziniet* (polite/plural imperative; p. 23).
-- **formulēt** (formulate): *formulējiet* (polite/plural imperative; p. 23).
-- **nepalaist** (not miss/skip): *Nepalaidiet* (negative polite/plural imperative; p. 32).
-- **atvainot** (excuse): *Atvainojiet* (polite/plural imperative; p. 33).
-- **dot** (give): *Dodiet* (polite/plural imperative; p. 33).
-- **sacīt** (say): *Sakiet* (polite/plural imperative; p. 34).
-
-### Exam-instruction nouns
-
-**uzdevums** (task/exercise, m.); **norāde** (instruction, f.); **jautājums** (question, m.); **atbilde** (answer, f.); **variants** (option, m.); **teksts** (text, m.); **teikums** (sentence, m.); **vārds** (word, m.); **attēls** (picture, m.); **ieraksts** (recording/entry, m.); **saruna** (conversation, f.); **runātājs** (speaker, m.); **punkts** (point, m.); **vērtējums** (assessment/score, m.); **prasme** (skill, f.); **daļa** (part/section, f.).
-
-### Other instruction vocabulary
-
-- **Adjectives:** *vienkāršs/vienkārša* (simple); *atbilstošs/atbilstoša* (appropriate); *pareizs/pareiza* (correct); *skaidrs/skaidra* (clear); *pilns/pilna* (complete); *patstāvīgs/patstāvīga* (independent); *maksimāls/maksimāla* (maximum).
-- **Adverbs:** *lūdzu* (please); *patstāvīgi* (independently); *skaļi* (aloud); *pareizi* (correctly); *secīgi* (in sequence); *uzmanīgi* (carefully); *atbilstoši* (accordingly).
-- **Prepositions:** *par* (about/regarding); *atbilstoši* + dative (according to); *no* + genitive (from); *līdz* + dative (up to/until); *ar* + instrumental (with/by); *pēc* + genitive (after/according to).
-
-**Audit boundary:** This index adds the overlooked task-command forms and exam-instruction vocabulary. The topic sections remain a curated study list; this is not a token-by-token inventory of every repeated word, name, number, pronoun, conjunction, or inflected noun in the PDF.
-
-### Final listening transcript: additional searchable forms (PDF pp. 32–34)
-
-These forms occur in the final printed transcript. They are grouped here so that inflected forms at the end of the paper can be searched directly; the form after the arrow is the base form.
-
-- **Verbs:** *gribēju* → gribēt (wanted); *varēšu* → varēt (will be able); *atpūsties* → atpūsties (rest); *plāno* → plānot (plans); *pavadīt* → pavadīt (spend time); *ceļosim* → ceļot (will travel); *apskatījām* → apskatīt (visited/looked at); *priecājās* → priecāties (was glad); *atsūti/atsūtīšu* → atsūtīt (send); *nopirku* → nopirkt (bought); *dāvināšu* → dāvināt (will give); *svinēsiet* → svinēt (will celebrate); *iesim* → iet (will go); *vēlaties* → vēlēties (want); *dodiet* → dot (give); *pārdod* → pārdot (sells); *darīsi* → darīt (will do); *kārtoju* → kārtot (am tidying); *braukšu/brauksim* → braukt (will travel); *gaidīšu* → gaidīt (will wait); *nāksi* → nākt (will come); *netikšu* → tikt (will not manage/be able); *mācies* → mācīties (study); *kavēt* → kavēt (miss/be late for); *atnāksi* → atnākt (will come); *piezvani* → piezvanīt (call); *piedāvā* → piedāvāt (offers); *organizējam* → organizēt (organize); *aties* → atiet (departs).
-- **Nouns:** draudzene (female friend, f.); radi (relatives, m. pl.); vieta (place, f.); muzejs (museum, m.); meita (daughter, f.); trauks (vessel/dish, m.); izstāde (exhibition, f.); stikls (glass, m.); amatniecība (crafts, f.); māsīca (female cousin, f.); foto (photo, m.); bilde (picture, f.); vārda diena (name day, f.); smaržas (perfume, f. pl.); restorāns (restaurant, m.); pilieni (drops, m. pl.); tablete (tablet, f.); cents (cent, m.); recepte (prescription, f.); drēbju skapis (clothes wardrobe, m.); veikals (shop, m.); izpārdošana (sale, f.); kurpe (shoe, f.); futbola spēle (football match, f.); eksāmens (exam, m.); vakariņas (dinner, f. pl.); firma (company, f.); ekskursija (excursion, f.); autobuss (bus, m.); birojs (office, m.); persona (person, f.); informācija (information, f.).
-- **Adjectives:** *skaistu/skaista* → skaists/skaista (beautiful); *piecgadīgā* → piecgadīgs/piecgadīga (five-year-old); *interesantas* → interesants/interesanta (interesting); *laba* → labs/laba (good); *tuvākā* → tuvāks/tuvāka (nearest); *jaunas* → jauns/jauna (new).
-- **Adverbs:** *šoreiz* (this time); *drīzāk* (rather/sooner); *tiešām* (really); *augustā* → augusts (in August; month noun in locative); *noteikti* (certainly); *labāk* (better); *pašreiz* (currently); *kopā* (together); *regulāri* (regularly); *atpakaļ* (back).
-- **Prepositions:** *ar* (with/by); *no* (from); *pa* (along/through); *uz* (to); *pie* (at/to); *par* (about/for); *pēc* (after); *bez* (without); *pret* (against/for); *līdz* (until/to).
 
 
