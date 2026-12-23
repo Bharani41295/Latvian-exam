@@ -1,4 +1,4 @@
-# Latvian A2 Exam: Independent Syllabus and Sample-Paper Vocabulary Analysis
+﻿# Latvian A2 Exam: Independent Syllabus and Sample-Paper Vocabulary Analysis
 
 ## Scope and method
 
@@ -6,7 +6,7 @@ This reference was rebuilt from the attached English syllabus text and the local
 
 Useful A1 foundations were checked against all 12 lesson vocabulary PDFs in `Latvian-A1-word-list` and added under the relevant C sections as “A1 book essentials”; items already covered in the topic sections were not needlessly repeated. The official topic hierarchy is retained as five broad syllabus areas and 17 detailed subtopics. **A** is the vocabulary needed to express the syllabus content; **B** lists words attested in the paper, with an infinitive or dictionary form and the form(s) used in the paper; **C** adds useful A2 words and phrases for answering the topic. In A, nouns are marked **m.** (masculine) or **f.** (feminine), verbs are infinitives, adjectives show masculine/feminine forms when they differ, and prepositions include a short usage note. In B, “paper form → lemma” records inflected forms that occur in the PDF.
 
-Paper vocabulary is grouped by its most relevant topic. Common function words can serve several topics, so the comparison does not repeat every occurrence. The lists focus on lexical verbs, adjectives, adverbs, and prepositions; numerals, pronouns, conjunctions, and proper names are included where they are useful to the tasks but are not counted as those four categories.
+Paper vocabulary is grouped by its most relevant topic. Common function words can serve several topics, so the comparison does not repeat every occurrence. The sample-paper sections include nouns as well as verbs, adjectives, adverbs, and prepositions. Nouns are normalized to nominative lemma form and marked for gender. Topic placement reflects the most relevant exam context; repeated nouns may appear under more than one topic when they occur in separate contexts.
 
 ## 1. Personal information
 
@@ -22,6 +22,7 @@ Paper vocabulary is grouped by its most relevant topic. Common function words ca
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** persona (person, f.); vārds (name, m.); uzvārds (surname, m.); adrese (address, f.); tālrunis (telephone, m.); numurs (number, m.); informācija (information, f.); dati (data, m. pl.).
 - **Verbs:** *uzrāda, uzrāda* → uzrādīt (show/present); *uzraksta, uzrakstiet* → uzrakstīt (write); *dzīvojat, dzīvo, dzīvoja* → dzīvot (live); *ir, esmu, esi, bija, būtu, būs* → būt (be); *sniedziet, sniegt* → sniegt (provide); *formulē* → formulēt (formulate).
 - **Adjectives:** *derīgu* → derīgs/derīga (valid); *personu apliecinošu* → personu apliecinošs/apliecinoša (identifying); *skaidru* → skaidrs/skaidra (clear); *precīzu* → precīzs/precīza (precise).
 - **Adverbs:** *jau* (already), *arī* (also), *cik* (how much/how many), *kur* (where), *kā* (how), *pašreiz* (currently), *tagad* (now).
@@ -47,6 +48,7 @@ A1 book essentials: dzimšanas vieta (place of birth, f.); telefons (telephone, 
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** ģimene (family, f.); ģimenes loceklis (family member, m.); dēls (son, m.); meita (daughter, f.); vīrs (husband, m.); sieva (wife, f.); bērns (child, m.); draugs (friend, m.); draudzene (friend, f.); dzimšanas diena (birthday, f.).
 - **Verbs:** *dzīvo, dzīvoja* → dzīvot (live); *strādā, strādās, strādāt* → strādāt (work); *studēs* → studēt (study); *mācījās, mācies* → mācīties (study); *patika* → patikt (like); *svinēsiet* → svinēt (celebrate); *dāvināšu, dāvina* → dāvināt (give a gift); *atsūti, atsūtīšu* → atsūtīt (send); *gribēja, grib* → gribēt (want); *lūdz* → lūgt (ask/request).
 - **Adjectives:** *piecgadīgā* → piecgadīgs/piecgadīga (five-year-old); *skaistu* → skaists/skaista (beautiful); *aktīva* → aktīvs/aktīva (active); *jaunākā* → jaunāks/jaunāka (younger); *laba* → labs/laba (good).
 - **Adverbs:** *drīz* (soon), *jau* (already), *kopā* (together), *daudz* (a lot), *visvairāk* (most), *ārā* (outside), *vakarā* (in the evening).
@@ -72,6 +74,7 @@ A1 book essentials: vecāki (parents, m. pl.); brālis (brother, m.); māsa (sis
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** māja (house/home, f.); dzīvoklis (apartment, m.); istaba (room, f.); stāvs (floor/storey, m.); kabinets (office/room, m.); adrese (address, f.); pilsēta (city, f.); lauki (countryside, m. pl.); dzīvokļa īpašnieks (apartment owner, m.); mājas īpašnieks (homeowner, m.).
 - **Verbs:** *atrodas* → atrasties (be located); *remontēt* → remontēt (renovate); *salūza* → salūzt (break down); *regulēt* → regulēt (adjust); *salabot* → salabot (repair); *meklē* → meklēt (look for); *dzīvot* → dzīvot (live); *patīk* → patikt (like).
 - **Adjectives:** *jauno, jaunas* → jauns/jauna (new); *augsta* → augsts/augsta (high); *tuvākā* → tuvāks/tuvāka (nearest).
 - **Adverbs:** *blakus* (next to), *mājās* (at home), *ārā* (outside), *ātri* (quickly), *kur* (where), *te* (here), *tur* (there).
@@ -99,6 +102,7 @@ A1 book essentials: logs (window, m.); dārzs (garden, m.); kaimiņš/kaimiņien
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** skola (school, f.); augstskola (higher education institution, f.); universitāte (university, f.); students (student, m.); skolotājs (teacher, m.); skolotāja (teacher, f.); lekcija (lecture, f.); eksāmens (exam, m.); valoda (language, f.); kurss (course, m.); jautājums (question, m.); atbilde (answer, f.).
 - **Verbs:** *lasiet, lasīt* → lasīt (read); *klausieties* → klausīties (listen); *izvēlieties, izvēlas* → izvēlēties (choose); *ievelciet, ievelk* → ievilkt (draw/fill in); *atzīmējiet, atzīmē* → atzīmēt (mark); *studēs* → studēt (study); *mācījās, mācies, mācies un mācies* → mācīties (study); *kavēt* → kavēt (miss/be late for); *formulējiet, formulē* → formulēt (formulate); *iegūt, iegūst* → iegūt (obtain); *paskaidrot* → paskaidrot (explain); *izprot* → izprast (understand). *izlasiet* → izlasīt (read); *rakstiet, uzrakstiet, uzraksta* → rakstīt/uzrakstīt (write); *uzdodiet, uzdod* → uzdot (ask); *atbildiet, jāatbild* → atbildēt (answer); *uzrāda* → uzrādīt (show/present); *izsniedz* → izsniegt (issue); *autentificējas* → autentificēties (authenticate); *pildītu, pilda* → pildīt (complete); *aizpilda* → aizpildīt (fill in); *izmanto* → izmantot (use); *jāievēro* → ievērot (follow/observe); *pārkāpj* → pārkāpt (violate); *sastāda* → sastādīt (draw up); *izraida* → izraidīt (expel); *saprot, saprast* → saprast (understand); *spēj* → spēt (be able); *pierakstīt* → pierakstīt (write down); *aprakstīt* → aprakstīt (describe); *pamatot* → pamatot (justify); *pastāstīt* → pastāstīt (tell); *veidot* → veidot (create); *atkārtot* → atkārtot (repeat); *vērtē* → vērtēt (assess); *atbilst* → atbilst (match/be relevant); *drīkst izmantot* → drīkstēt (be permitted); *izpildīt* → izpildīt (complete/fulfil); *ieteikt* → ieteikt (recommend); *informējam* → informēt (inform); *jāsaprot* → saprast (must understand); *uztvert* → uztvert (perceive); *jāizvēlas* → izvēlēties (must choose); *jāatzīmē* → atzīmēt (must mark); *jāievelk* → ievilkt (must fill in); *aprakstiet* → aprakstīt (describe).
 - **Adjectives:** *īsu, īsā, īsi* → īss/īsa (short); *vienkāršu, vienkāršā* → vienkāršs/vienkārša (simple); *svarīgākās* → svarīgs/svarīga (important); *nezināmu* → nezināms/nezināma (unknown); *plašāks, sarežģītāks* → plašāks/plašāka, sarežģītāks/sarežģītāka (broader, more complex); *pareizo, pareizais* → pareizs/pareiza (correct); *nepareizs* → nepareizs/nepareiza (incorrect); *atbilstošo* → atbilstošs/atbilstoša (appropriate); *liekas* → lieks/lieka (extra/unused).
 - **Adverbs:** *fragmentāri* (fragmentarily), *skaidri* (clearly), *neizvērsti* (briefly/not at length), *ilgi* (for a long time), *kur* (where), *cik ilgi* (how long), *dažkārt* (sometimes), *atbilstīgi* (in accordance), *lēnā tempā* (at a slow pace).
@@ -124,6 +128,7 @@ A1 book essentials: skolnieks/skolniece (school pupil, m./f.); students/studente
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** darbs (work/job, m.); darbavieta (workplace, f.); firma (company, f.); birojs (office, m.); profesija (profession, f.); darba laiks (working hours, m.); kolēģis (colleague, m.); kolēģe (colleague, f.); pienākums (duty, m.); komandējums (business trip, m.).
 - **Verbs:** *strādā, strādās, strādāt* → strādāt (work); *jāzina* → zināt (know); *jāprot, prot* → prast (know how to); *dara, darīt* → darīt (do); *meklē* → meklēt (look for); *atnes, atnest* → atnest (bring); *apmācīs* → apmācīt (train); *piedāvā* → piedāvāt (offer); *organizējam* → organizēt (organize); *ierodoties* → ierasties (arrive); *kārto* → kārtot (take/arrange; in context, tidy); *sāku* → sākt (begin); *domāt* → domāt (think); *kļūs* → kļūt (become).
 - **Adjectives:** *kopējais* → kopējs/kopēja (total); *maksimālais* → maksimāls/maksimāla (maximum); *minimālais* → minimāls/minimāla (minimum); *tehniskas* → tehnisks/tehniska (technical); *izveidoto* → izveidots/izveidota (created); *izsniegtos* → izsniegts/izsniegta (issued).
 - **Adverbs:** *patstāvīgi* (independently), *elektroniski* (electronically), *rakstiski* (in writing), *klātienē* (in person), *regulāri* (regularly), *galvenokārt* (mainly), *tikai* (only), *vēl vienu reizi* (once again).
@@ -151,6 +156,7 @@ A1 book essentials: darbadiena (workday, f.); brīvdiena (day off, f.); kolēģi
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** diena (day, f.); nedēļa (week, f.); mēnesis (month, m.); gads (year, m.); rīts (morning, m.); pēcpusdiena (afternoon, f.); vakars (evening, m.); nakts (night, f.); stunda (hour, f.); minūte (minute, f.); sekunde (second, f.); lietus (rain, m.); sniegs (snow, m.); laikapstākļi (weather, m. pl.); temperatūra (temperature, f.).
 - **Verbs:** *sāksies, sāks* → sākties/sākt (begin); *notiks, notiek* → notikt (happen); *būs, bija, ir* → būt (be); *gaidīšu* → gaidīt (wait); *kavēja* → kavēt (be delayed); *sākās* → sākties (begin); *atiet, aties* → atiet (depart); *sāks rādīt* → sākt/rādīt (begin showing).
 - **Adjectives:** *jaunā, jauno* → jauns/jauna (new); *karsts* → karsts/karsta (hot); *skaistu, skaista* → skaists/skaista (beautiful); *interesantas* → interesants/interesanta (interesting); *tuvākā* → tuvāks/tuvāka (nearer/nearest); *garu* → garš/gara (long); *divas, trīs* are numerals, not adjectives here, *nākamajā* → nākamais/nākamā (next).
 - **Adverbs:** *šodien* (today), *vakar* (yesterday), *rīt* (tomorrow), *drīz* (soon), *tagad* (now), *vēl* (still/another), *jau* (already), *cikos* (at what time), *kad* (when), *cik ilgi* (how long), *tiešām* (really).
@@ -176,6 +182,7 @@ A1 book essentials: mēnesis (month, m.); gads (year, m.); nedē?a (week, f.); r
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** māja (house, f.); dzīvoklis (apartment, m.); darbs (task/work, m.); ēdiens (food, m.); mājdzīvnieks (pet, m.); suns (dog, m.); kaķis (cat, m.); trauks (dish, m.); veļa (laundry, f.); veļa (laundry, f.); trauks (dish, m.).
 - **Verbs:** *kārtoju* → kārtot (tidy/organize); *gatavoju, gatavot* → gatavot (cook); *cepsim* → cept (bake/fry); *spēlēja* → spēlēt (play); *atnāca* → atnākt (come/arrive); *izskatās* → izskatīties (look/appear); *darīsi* → darīt (do); *pavadīt* → pavadīt (spend time).
 - **Adjectives:** *lielā* → liels/liela (big); *neliela* → neliels/neliela (small/modest).
 - **Adverbs:** *mājās* (at home), *ārā* (outside), *katru dienu* (every day), *vakarā* (in the evening), *visu dienu* (all day), *kopā* (together).
@@ -201,6 +208,7 @@ A1 book essentials: kaķis (cat, m.); suns (dog, m.); putns (bird, m.); zivs (fi
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** brokastis (breakfast, f. pl.); pusdienas (lunch, f. pl.); vakariņas (dinner, f. pl.); ēdiens (dish/food, m.); dzēriens (drink, m.); restorāns (restaurant, m.); kafejnīca (café, f.); galds (table, m.); ēdienkarte (menu, f.); cena (price, f.); eiro (euro, m.); cents (cent, m.).
 - **Verbs:** *cepsim* → cept (bake); *gatavot, gatavoju* → gatavot (cook); *pasūta* → pasūtīt (order); *piedāvā* → piedāvāt (offer); *atradīsiet* → atrast (find); *garšo* is not used in the paper’s menu text; *maksā* → maksāt (cost).
 - **Adjectives:** *garšīgas* → garšīgs/garšīga (tasty); *ceptiem* → cepts/cepta (baked/fried); *tradicionālos* → tradicionāls/tradicionāla (traditional); *dažādu* → dažāds/dažāda (various); *interesantāki* → interesants/interesanta (more interesting).
 - **Adverbs:** *galvenokārt* (mainly), *vairāk* (more), *šodien* (today), *katru darbadienu* (every workday), *tikai* (only), *neparasti* (unusually).
@@ -228,6 +236,7 @@ A1 book essentials: maize (bread, f.); piens (milk, m.); ūdens (water, m.); kaf
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** grāmata (book, f.); radio (radio, m.); televīzija (television, f.); internets (internet, m.); informācija (information, f.); muzejs (museum, m.); teātris (theatre, m.); opera (opera, f.); koncerts (concert, m.); bibliotēka (library, f.); ezers (lake, m.); upe (river, f.); jūra (sea, f.); sēne (mushroom, f.); oga (berry, f.).
 - **Verbs:** *lasa, lasīt* → lasīt (read); *skatīties* → skatīties (watch); *klausieties* → klausīties (listen); *interesē* → interesēt (interest); *krāj* → krāt (collect/save); *nodarbojas* → nodarboties (engage in); *slēpo* → slēpot (ski); *skriet* → skriet (run); *apmeklējām* → apmeklēt (visit); *priecājās* → priecāties (be happy); *atpūšas, atpūsties* → atpūsties (rest); *iegūstat, iegūt* → iegūt (obtain); *atpūšaties* → atpūsties (rest); *rādīt* → rādīt (show); *viesojās* → viesoties (visit/stay as a guest); *nepalaidiet* → nepalaist (do not miss).
 - **Adjectives:** *pazīstamais* → pazīstams/pazīstama (well-known); *aktīva* → aktīvs/aktīva (active); *jaunākā* → jaunāks/jaunāka (younger); *interesantas* → interesants/interesanta (interesting); *skaista, skaistu* → skaists/skaista (beautiful); *piecgadīgā* → piecgadīgs/piecgadīga (five-year-old).
 - **Adverbs:** *brīvajā laikā* (in free time), *ļoti* (very), *daudz* (a lot), *visvairāk* (most), *ārā* (outside), *kopā* (together), *bieži* (often), *parasti* (usually), *jau* (already), *arī* (also), *tepat* (right here), *tiešām* (really).
@@ -253,6 +262,7 @@ A1 book essentials: avīze (newspaper, f.); ?urn?ls (magazine, m.); dators (comp
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** svētki (celebration/holiday, m. pl.); dzimšanas diena (birthday, f.); izlaidums (graduation, m.); Ziemassvētki (Christmas, m. pl.); Jaunais gads (New Year, m.); Lieldienas (Easter, f. pl.); ielūgums (invitation, m.); dāvana (gift, f.); viesis (guest, m.); ģimene (family, f.).
 - **Verbs:** *atnāc* → atnākt (come); *sāksies* → sākties (begin); *uzaicināju* → uzaicināt (invite); *cepsim* → cept (bake); *plānojam* → plānot (plan); *aiziet, iesim* → aiziet/iet (go); *nāksi* → nākt (come); *brauks* → braukt (travel/drive); *aizvedīs* → aizvest (take/drive someone); *ielūdz* → ielūgt (invite); *svinēsiet* → svinēt (celebrate); *dāvināšu, dāvina* → dāvināt (give); *atsūti, atsūtīšu* → atsūtīt (send); *vēlējās* → vēlēties (wish/want); *aicinām* → aicināt (invite); *padejot* → padejot (dance a little); *ņemt* → ņemt (take); *atvadieties* → atvadīties (say goodbye); *sasveicinieties* → sasveicināties (greet one another).
 - **Adjectives:** *skaistus* → skaists/skaista (beautiful); *laba* → labs/laba (good); *jaunas* → jauns/jauna (new); *interesanta* → interesants/interesanta (interesting).
 - **Adverbs:** *rīt* (tomorrow), *drīz* (soon), *vakarā* (in the evening), *arī* (also), *jau* (already), *kopā* (together), *diemžēl* (unfortunately), *noteikti* (certainly).
@@ -278,6 +288,7 @@ A1 book essentials: dzimšanas diena (birthday, f.); dāvana (gift, f.); Ziemass
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** sports (sport, m.); futbola spēle (football match, f.); futbols (football, m.); sporta veids (type of sport, m.); spēle (game/match, f.); stadions (stadium, m.); lekcija (lecture, f.); eksāmens (exam, m.).
 - **Verbs:** *spēlēja* → spēlēt (play); *brauc* → braukt (ride/go); *slēpo* → slēpot (ski); *skriet* → skriet (run); *nodarbojas* → nodarboties (engage in); *skatīties* → skatīties (watch); *patīk* → patikt (like).
 - **Adjectives:** *aktīva* → aktīvs/aktīva (active); *jaunākā* → jaunāks/jaunāka (younger); *populārākie* → populārs/populāra (most popular).
 - **Adverbs:** *ļoti* (very), *daudz* (a lot), *ārā* (outside), *kopā* (together), *visvairāk* (most), *bieži* (often).
@@ -303,6 +314,7 @@ A1 book essentials: futbols (football, m.); basketbols (basketball, m.); teniss 
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** ceļojums (trip, m.); ekskursija (excursion, f.); pils (castle/palace, f.); autobuss (bus, m.); birojs (office, m.); firma (company, f.); cena (price, f.); persona (person, f.); eiro (euro, m.); sestdiena (Saturday, f.); septembris (September, m.); stunda (hour, f.).
 - **Verbs:** *brauc, braucāt, brauksim, brauks* → braukt (travel/drive); *ceļojis, ceļoja, ceļosim* → ceļot (travel); *atnāca* → atnākt (come/arrive); *aizvedīs* → aizvest (take/drive); *atiet, aties* → atiet (depart); *nokļūt* → nokļūt (get to); *apmeklējām* → apmeklēt (visit); *pavadīt* → pavadīt (spend); *kavēja* → kavēt (be delayed); *bija* → būt (be); *ceļojāt, bijāt* → ceļot/būt (travel/be); *varēsiet* → varēt (be able to); *viesojās* → viesoties (visit/stay as a guest).
 - **Adjectives:** *skaistu, skaista* → skaists/skaista (beautiful); *augsti* → augsts/augsta (high); *karsts* → karsts/karsta (hot); *interesantas* → interesants/interesanta (interesting); *piecgadīgā* → piecgadīgs/piecgadīga (five-year-old); *tuvākā* → tuvāks/tuvāka (nearest).
 - **Adverbs:** *rīt* (tomorrow), *tepat* (right here), *kopā* (together), *bieži* (often), *ļoti* (very), *drīzāk* (rather), *tiešām* (really), *vislabāk* (best), *atpakaļ* (back), *tur* (there), *varbūt* (maybe), *šoreiz* (this time), *tāpat* (just/as usual).
@@ -330,6 +342,7 @@ A1 book essentials: ceļš (road/way, m.); brauciens (journey/ride, m.); viesnī
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** veikals (shop, m.); izpārdošana (sale, f.); apģērbs (clothing, m.); drēbes (clothes, f. pl.); skapis (wardrobe, m.); kurpe (shoe, f.); cena (price, f.); eiro (euro, m.); cents (cent, m.); numurs (number/size, m.).
 - **Verbs:** *pērkat, pērk* → pirkt (buy); *nopirku, nopirka* → nopirkt (buy); *iegādāties* → iegādāties (purchase); *maksā* → maksāt (cost); *izvēlas* → izvēlēties (choose); *var iegādāties* → iegādāties (can purchase); *meklē* → meklēt (look for); *piedāvā* → piedāvāt (offer); *nopirku, nopirka* → nopirkt (buy); *pērkat* → pirkt (buy).
 - **Adjectives:** *jaunas* → jauns/jauna (new); *krāsainajām* → krāsains/krāsaina (colourful); *jebkurām* → jebkurš/jebkura (any); *dažādu* → dažāds/dažāda (various); *lielā* → liels/liela (large); *skaistus* → skaists/skaista (beautiful).
 - **Adverbs:** *biežāk* (more often), *labāk* (better), *tikai* (only), *šodien* (today), *katru darbadienu* (every workday), *kur* (where), *cik* (how much/how many).
@@ -355,6 +368,7 @@ A1 book essentials: lielveikals (supermarket, m.); tirgus (market, m.); prece (g
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** restorāns (restaurant, m.); ēdienkarte (menu, f.); ēdiens (food/dish, m.); apmeklētājs (visitor, m.); tauta (people/nation, f.); cena (price, f.); viesis (guest, m.); uzdevums (task, m.); zupa (soup, f.); nosaukums (name/title, m.).
 - **Verbs:** *pasūta* → pasūtīt (order); *piedāvā* → piedāvāt (offer); *strādā, strādās* → strādāt (be open/work); *atradīsiet* → atrast (find); *maksā* → maksāt (cost); *gatavoju* → gatavot (cook); *cepsim* → cept (bake); *izskatās* → izskatīties (look/appear).
 - **Adjectives:** *garšīgas* → garšīgs/garšīga (tasty); *ceptiem* → cepts/cepta (baked/fried); *tradicionālos* → tradicionāls/tradicionāla (traditional); *dažādu* → dažāds/dažāda (various); *interesantāki* → interesants/interesanta (more interesting); *slēgts* → slēgts/slēgta (closed).
 - **Adverbs:** *katru darbadienu* (every workday), *šodien* (today), *tikai* (only), *galvenokārt* (mainly), *vairāk* (more), *neparasti* (unusually), *arī* (also).
@@ -380,6 +394,7 @@ A1 book essentials: ēdienkarte (menu, f.); ēdiens (food/dish, m.); dzēriens (
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** ārsts (doctor, m.); ārste (doctor, f.); poliklīnika (polyclinic, f.); kabinets (office/consulting room, m.); galva (head, f.); kakls (throat/neck, m.); vēders (stomach, m.); kāja (leg/foot, f.); roka (arm/hand, f.); temperatūra (temperature, f.); aptieka (pharmacy, f.); zāles (medicine, f. pl.); iesnas (runny nose, f. pl.); piliens (drop, m.); tablete (tablet, f.); recepte (prescription, f.).
 - **Verbs:** *sāp* → sāpēt (hurt); *vajag* → vajadzēt (need); *izvēlas* → izvēlēties (choose); *grib* → gribēt (want); *maksā* → maksāt (cost); *pārdod* → pārdot (sell); *ir, bija* → būt (be); *sākās* → sākties (begin); *dodiet* → dot (give); *atvainojiet, atvainojamies* → atvainoties (apologize/excuse).
 - **Adjectives:** *vesels* → vesels/vesela (healthy); *slims* → slims/slima (ill); *paaugstināta* → paaugstināts/paaugstināta (elevated); *augsta* → augsts/augsta (high).
 - **Adverbs:** *ļoti* (very), *labāk* (better), *mājās* (at home), *kur* (where), *kāpēc* (why), *rīt* (tomorrow), *visu dienu* (all day).
@@ -405,6 +420,7 @@ A1 book essentials: dakteris/daktere (doctor, m./f.); iesnas (runny nose, f. pl.
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** dzīvoklis (apartment, m.); remonts (repair/renovation, m.); veikals (shop, m.); būvmateriāls (building material, m.); tapete (wallpaper, f.); krāsa (paint/colour, f.); atlaide (discount, f.); senioris (senior, m.); stāvs (floor/storey, m.); biļešu kase (ticket office, f.); izeja (exit, f.); stacija (station, f.).
 - **Verbs:** *remontēt* → remontēt (repair/renovate); *regulēt* → regulēt (adjust); *salūza* → salūzt (break down); *salabot* → salabot (fix); *meklē* → meklēt (look for); *sūtīt, atsūti, atsūtīšu* → sūtīt/atsūtīt (send); *saņemt* → saņemt (receive); *maksā* → maksāt (cost); *atvainojamies* → atvainoties (apologize); *nosūtīt* → nosūtīt (send off); *saņemt* → saņemt (receive); *atvainojamies* → atvainoties (apologize).
 - **Adjectives:** *tehniskas* → tehnisks/tehniska (technical); *derīgu* → derīgs/derīga (valid); *tuvākā* → tuvs/tuvāka (nearest); *sagādātajām* → sagādāts/sagādāta (caused/provided, in a fixed apology phrase).
 - **Adverbs:** *ātri* (quickly), *regulāri* (regularly), *cik ilgi* (how long), *te* (here), *tur* (there), *pašreiz* (currently).
@@ -430,6 +446,7 @@ A1 book essentials: frizētava (hair salon, f.); pasts (post office/mail, m.); b
 
 **B. Sample-paper vocabulary**
 
+- **Nouns (nominative base forms):** satiksme (traffic, f.); vilciens (train, m.); stacija (station, f.); biļete (ticket, f.); biļešu kase (ticket office, f.); izeja (exit, f.); brauciens (journey, m.); pietura (stop, f.); autobuss (bus, m.); transportlīdzeklis (vehicle, m.).
 - **Verbs:** *brauc, brauc, braucāt, brauksim, brauks* → braukt (travel/drive); *atiet, aties* → atiet (depart); *aizvedīs* → aizvest (take/drive); *nokļūt* → nokļūt (get to); *pērk, pērkat, nopirku* → pirkt/nopirkt (buy); *kavēja* → kavēt (be delayed); *atrodas* → atrasties (be located).
 - **Adjectives:** *pirmajā* → pirmais/pirmā (first); *otrajā* → otrais/otrā (second); *tuvākā* → tuvāks/tuvāka (nearest); *skaistu* → skaists/skaista (beautiful), *cienījamie* → cienījams/cienījama (dear/respected).
 - **Adverbs:** *atpakaļ* (back), *rīt* (tomorrow), *bieži* (often), *kopā* (together), *kur* (where), *uz kurieni* (where to), *cik ilgi* (how long), *tur* (there), *tepat* (right here).
@@ -442,3 +459,6 @@ biļeti pirkt (buy a ticket); atiešanas laiks (departure time, m.); pienākšan
 A1 book essentials: tramvajs (tram, m.); trolejbuss (trolleybus, m.); velosipēds (bicycle, m.); perons (platform, m.); maršruts (route, m.); vadīt (drive); gaidīt (wait); nokavēt (miss/be late for); augšā (upstairs/up); lejā (downstairs/down).
 
 **Comparison:** Shared: *braukt, atiet, aizvest, nokļūt, pirkt, atrasties, kavēt, pirmais, otrais, tuvākā, atpakaļ, bieži, kur, uz kurieni, no, līdz, uz, ar, pa, pēc*. Syllabus-focused: transport types, route and journey duration, stops, and tickets. Paper-focused: specific departure/arrival forms and *tepat, tur*.
+
+
+
